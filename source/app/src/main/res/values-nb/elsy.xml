@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Added for the Elsy Phone, 2026. SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+    <string name="elsy_more_apps">Flere apper</string>
+</resources>

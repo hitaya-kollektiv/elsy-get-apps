@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Added for the Elsy Phone, 2026. SPDX-License-Identifier: GPL-3.0-or-later -->
+<resources>
+    <string name="elsy_more_apps">More apps</string>
+    <!-- The licence asks for this notice, with the date -->
+    <string name="elsy_changed" translatable="false">Made from Aurora Store 4.8.6 by Aurora OSS. Changed by Elsy Labs in December 2026. Free software under the GNU General Public License, version 3 or later.</string>
+</resources>

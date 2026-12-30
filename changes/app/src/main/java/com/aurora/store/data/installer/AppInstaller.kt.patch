@@ -1,0 +1,15 @@
+--- a/app/src/main/java/com/aurora/store/data/installer/AppInstaller.kt
++++ b/app/src/main/java/com/aurora/store/data/installer/AppInstaller.kt
+@@ -8,0 +9,1 @@
++import android.Manifest
+@@ -138,0 +140,10 @@
++                    // Elsy: with this right Android asks nobody, whatever Android an app is built for
++                    if (context.checkSelfPermission(Manifest.permission.INSTALL_PACKAGES) ==
++                        PackageManager.PERMISSION_GRANTED
++                    ) {
++                        return PackageUtil.isInstalled(context, packageName) &&
++                            context.packageManager.getUpdateOwnerPackageNameCompat(packageName) ==
++                            BuildConfig.APPLICATION_ID
++                    }
++
++

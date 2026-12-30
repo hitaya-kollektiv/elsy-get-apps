@@ -1,0 +1,12 @@
+--- a/app/src/main/java/com/aurora/store/util/PackageUtil.kt
++++ b/app/src/main/java/com/aurora/store/util/PackageUtil.kt
+@@ -193,7 +193,2 @@
+-    fun isSelfUpdateSupported(context: Context): Boolean {
+-        val flavorEligible = BuildConfig.FLAVOR == FLAVOUR_VANILLA ||
+-            BuildConfig.FLAVOR == FLAVOUR_PRELOAD
+-        return flavorEligible &&
+-            BuildType.CURRENT != BuildType.DEBUG &&
+-            !CertUtil.isFDroidApp(context, BuildConfig.APPLICATION_ID)
+-    }
++    @Suppress("UNUSED_PARAMETER")
++    fun isSelfUpdateSupported(context: Context): Boolean = false // Elsy brings the updates of this app

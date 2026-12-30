@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Drawn for the Elsy Phone, 2026. SPDX-License-Identifier: GPL-3.0-or-later -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#1F4B50"
+        android:pathData="M33.0,26h11.0a7.0,7.0 0,0 1,7.0 7.0v11.0a7.0,7.0 0,0 1,-7.0 7.0h-11.0a7.0,7.0 0,0 1,-7.0 -7.0v-11.0a7.0,7.0 0,0 1,7.0 -7.0zM64.0,26h11.0a7.0,7.0 0,0 1,7.0 7.0v11.0a7.0,7.0 0,0 1,-7.0 7.0h-11.0a7.0,7.0 0,0 1,-7.0 -7.0v-11.0a7.0,7.0 0,0 1,7.0 -7.0zM33.0,57h11.0a7.0,7.0 0,0 1,7.0 7.0v11.0a7.0,7.0 0,0 1,-7.0 7.0h-11.0a7.0,7.0 0,0 1,-7.0 -7.0v-11.0a7.0,7.0 0,0 1,7.0 -7.0zM66.25,57h6.5v9.25h9.25v6.5h-9.25v9.25h-6.5v-9.25h-9.25v-6.5h9.25z" />
+</vector>

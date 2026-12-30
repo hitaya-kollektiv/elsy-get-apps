@@ -1,0 +1,14 @@
+--- a/app/src/main/java/com/aurora/store/data/work/DownloadWorker.kt
++++ b/app/src/main/java/com/aurora/store/data/work/DownloadWorker.kt
+@@ -51,0 +52,2 @@
++import com.aurora.store.elsy.ElsyApps
++import com.aurora.store.elsy.ElsyStore
+@@ -100,0 +103,1 @@
++    private val elsyStore: ElsyStore,
+@@ -336,0 +340,6 @@
++                // Elsy: the six apps must carry their maker's certificate
++                val local = PathUtil.getLocalFile(context, file, download)
++                if (!ElsyApps.isFromMaker(context, download.packageName, local)) {
++                    elsyStore.refused(download.packageName)
++                    error("Not from its maker")
++                }

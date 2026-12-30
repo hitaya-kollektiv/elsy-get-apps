@@ -1,0 +1,10 @@
+--- a/app/src/main/java/com/aurora/store/data/receiver/MigrationReceiver.kt
++++ b/app/src/main/java/com/aurora/store/data/receiver/MigrationReceiver.kt
+@@ -19,0 +20,1 @@
++import com.aurora.store.elsy.ElsyStore
+@@ -36,1 +37,1 @@
+-        private const val PREF_VERSION = 3 // BUMP THIS MANUALLY ON ADDING NEW MIGRATION STEP
++        const val PREF_VERSION = 3 // BUMP THIS MANUALLY ON ADDING NEW MIGRATION STEP
+@@ -123,0 +125,2 @@
++            // Elsy: while this app was replaced, its door was missing. She asks again when she hears this
++            context.contentResolver.notifyChange(ElsyStore.STATE, null)

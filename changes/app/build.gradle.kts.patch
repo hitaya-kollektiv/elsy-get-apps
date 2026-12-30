@@ -1,0 +1,13 @@
+--- a/app/build.gradle.kts
++++ b/app/build.gradle.kts
+@@ -60,1 +60,1 @@
+-        applicationId = "com.aurora.store"
++        applicationId = "com.helloelsy.apps"
+@@ -68,2 +68,3 @@
+-        versionCode = 78
+-        versionName = "4.8.6"
++        // Elsy: both counted by us, given from outside: -PelsyVersionCode=1 -PelsyVersionName=4.8.6-elsy.1
++        versionCode = providers.gradleProperty("elsyVersionCode").orElse("1").get().toInt()
++        versionName = providers.gradleProperty("elsyVersionName").orElse("4.8.6-elsy.0").get()
+@@ -145,1 +145,0 @@
+-            versionNameSuffix = "-preload"

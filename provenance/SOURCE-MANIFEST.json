@@ -1,0 +1,4985 @@
+{
+ "format": 1,
+ "project": "Elsy Get apps",
+ "application_id": "com.helloelsy.apps",
+ "historical_source_version": {
+  "name": "4.8.6-elsy.7",
+  "code": 7
+ },
+ "build_timestamp": 1797450831,
+ "upstream": {
+  "project": "Aurora Store",
+  "version": "4.8.6",
+  "url": "https://gitlab.com/AuroraOSS/AuroraStore",
+  "commit": "425156ec0f96de17a07e97a3fee2735b54cff172",
+  "tree": "e684d7362872b055d40fe334c0ea5cffa1a65f4b"
+ },
+ "files": [
+  {
+   "path": ".editorconfig",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1af01d6f73575dbf88466f0dad7ccd986358c4e2",
+   "sha256": "f37bb5de70e2db0ca0f191699308d8b140c22fd0d664c0f4a52edac1d2d37c27"
+  },
+  {
+   "path": ".gitignore",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "00b27ca70ccce484cedb74e399bdf8aad5d454ff",
+   "sha256": "6b42267b8d332bd2b29fdedd24fedd947902cf5797a4815ddf43d959c628fe8b"
+  },
+  {
+   "path": "LICENSE",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d9733091093d28fbaafa039e9e605c50f43a9509",
+   "sha256": "e16780aff588719628230b714c3beb9735d018df2d69f24f1927114cec180c38"
+  },
+  {
+   "path": "LICENSES/Apache-2.0.txt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "137069b823873b8bcf42979bcf8e9371052d26a2",
+   "sha256": "074e6e32c86a4c0ef8b3ed25b721ca23aca83df277cd88106ef7177c354615ff"
+  },
+  {
+   "path": "LICENSES/CC0-1.0.txt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0e259d42c996742e9e3cba14c677129b2c1b6311",
+   "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+  },
+  {
+   "path": "LICENSES/GPL-3.0-or-later.txt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "f6cdd22a6c1fbc887e08a215cb4beb3c47048041",
+   "sha256": "fb981668c18a279e285fc4d83fba1e836cc84dd4daa73c9697d3cfd2d8aca6e0"
+  },
+  {
+   "path": "REUSE.toml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "9da89fdffd6c95512c7c3380cf5d878f403cfdde",
+   "sha256": "cb9681af3124f83f963d85242689922d241e78bb67b5f9bc4ad9d2acfa7c648a"
+  },
+  {
+   "path": "app/.gitignore",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d79cd808fa5e14cbef111f8ec50e7af2298be6d4",
+   "sha256": "b813292e2e51a636946e1a94a057bdfcc5b47438d5b772e8939267e4a31354fc"
+  },
+  {
+   "path": "app/build.gradle.kts",
+   "mode": "100644",
+   "kind": "patched",
+   "change": "modified",
+   "blob": "c1b44e664ef45a864558ffd8e3401984ca9ba9ca",
+   "sha256": "51b536ae25a55174c51a65b8868a814cfa38ea59c4df989bf2e2dd8d78c0a9e1",
+   "upstream_blob": "1308a10dacb979786302c808038a786dc9b2ec77",
+   "upstream_sha256": "339c0266e51e41c620e60a46e62203e16b8e3a967b26660a4e711776c7460170",
+   "patch_sha256": "17d0df6abd13641f462649578e80c8f141645dd85940b1e72c6bb915db560753"
+  },
+  {
+   "path": "app/lint.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0cea4632751f6035fb4ab5e2db0addfec39fbfe5",
+   "sha256": "27c8e51e7dc06a449af6d1e47c5ce31be8b5059c66427b2ceb37964201c060e3"
+  },
+  {
+   "path": "app/proguard-rules.pro",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "38c09a2c32a6ecfb07a5be25bcfe4a2a97e6009e",
+   "sha256": "8afcd3f4751d221196018edc1de6e770ef0dd99805bff833caf5420ffac75251"
+  },
+  {
+   "path": "app/schemas/com.aurora.store.data.room.AuroraDatabase/10.json",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0c774dfb20ffe54285a7fac85fa262783ea97051",
+   "sha256": "1088f12fcd6cfd42902abf9e4571ca8842a8a15d8f5e91c5438d0006818012fb"
+  },
+  {
+   "path": "app/schemas/com.aurora.store.data.room.AuroraDatabase/11.json",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "72a1863b7c499ecd1a8c1d04c2dc1d1c3fcf402c",
+   "sha256": "57cd64264a99cd284b96875e6854632bb73bec32a4515eb78b93ba7ea05fb066"
+  },
+  {
+   "path": "app/schemas/com.aurora.store.data.room.AuroraDatabase/12.json",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "7f1b69063ea5b8669c099302f3f1523b05a78a66",
+   "sha256": "ba6e83a49ccd45a83dd54cc0fef24a39a6a9a67adcec1430e33c6f658636e516"
+  },
+  {
+   "path": "app/schemas/com.aurora.store.data.room.AuroraDatabase/13.json",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "47f766e5abaaab8823766562ffd45ae6d3058a6f",
+   "sha256": "67b22e4a901fa06440f7024a05ceaef31c950ede1fa255fd9d4b6860cab376e9"
+  },
+  {
+   "path": "app/schemas/com.aurora.store.data.room.AuroraDatabase/14.json",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a6e0b00d561d522cd0aa593005ec88e66af9553f",
+   "sha256": "ef3ced27f9b5fb4416c54916e5cacb60393cc621f0fbb4b5cbf715728bb6410b"
+  },
+  {
+   "path": "app/schemas/com.aurora.store.data.room.AuroraDatabase/15.json",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "99e25dbade739ca286dabe41dbbb45be454e995f",
+   "sha256": "e1e18f973afd7241fd2a73b9349c3dbc0dfd2227f91a40c7cae3f152d6103756"
+  },
+  {
+   "path": "app/schemas/com.aurora.store.data.room.AuroraDatabase/16.json",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d7fc2ae97696c9f794d98992d665a605d4b66f99",
+   "sha256": "02528c534a3561d54fa6a042eaf8e9d655a52c5b8059e7375e8e973c64891b23"
+  },
+  {
+   "path": "app/schemas/com.aurora.store.data.room.AuroraDatabase/5.json",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "9dcbe5a0f24006a797339212c4298f57390dfc4d",
+   "sha256": "f4ea562c64326ebbb3e1c65c3ce96b0f57626a40881fb8f010321f8934241270"
+  },
+  {
+   "path": "app/schemas/com.aurora.store.data.room.AuroraDatabase/6.json",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "17fb391020d3e9a9cb64f1c685ad93059a30d60a",
+   "sha256": "6be285e7c7d3544a0a5b775a69169257b7f96fd242685604ac780b90cd90a00c"
+  },
+  {
+   "path": "app/schemas/com.aurora.store.data.room.AuroraDatabase/7.json",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a011f8d89900526d6704d15541a1cfa5271ac66c",
+   "sha256": "b8d7b6c21620ac692cecc434d4b3e434e6b677b565a72c6fcc21695af3892430"
+  },
+  {
+   "path": "app/schemas/com.aurora.store.data.room.AuroraDatabase/8.json",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0810dcc35d4476e3fd6a7ce58879c7c63c32cd33",
+   "sha256": "e8b961d588aced8048951b1bbe6536729d4e91d56a6a83d5b8536a8bcebdc9e2"
+  },
+  {
+   "path": "app/schemas/com.aurora.store.data.room.AuroraDatabase/9.json",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "71413f8f3247afb48d131de0a9e7130658a8c86c",
+   "sha256": "eb8ae320844970288e92ad98a12d40cdc6c72d943fdd2b3a00b6dad725c16665"
+  },
+  {
+   "path": "app/src/androidTest/java/com/aurora/store/HiltInstrumentationTestRunner.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "be92d4abc54355e5574a1f241a8bb7677a828825",
+   "sha256": "1b78c7d3d3acded8e39c8a3649e434f61eb0cfcf2f9213ed609e05aabd75dbca"
+  },
+  {
+   "path": "app/src/androidTest/java/com/aurora/store/IsolatedTest.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "103c987149fd1518a4165308ab3f5782ff0752a3",
+   "sha256": "dc442bd69dd9e5a410c2ed3291a0a4cb8309f9879fd27f519a068e4132878b67"
+  },
+  {
+   "path": "app/src/androidTest/java/com/aurora/store/compose/composable/InfoTest.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "da51e9292d4940ce0d8552b6ce312e94472359e9",
+   "sha256": "b2228dc855bd1c0a8ca08da27906563e029ad66fdd2b9a509d2bfaa5352006ce"
+  },
+  {
+   "path": "app/src/androidTest/java/com/aurora/store/compose/composable/PermissionListItemTest.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "f7175638cdb916af39c42eb72427c2486bcf8d98",
+   "sha256": "f46dc37e59cff734113545d04fd7d9d55d8bd1d2194d8812d303d38c43cd4db2"
+  },
+  {
+   "path": "app/src/androidTest/java/com/aurora/store/compose/composable/PlaceholderTest.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "fda30c966476913f1a287669a377f9b8d56d4649",
+   "sha256": "1faa1c4de619d8a5608069c192841cd3ac92f2e50e0740063736179f4ab816a9"
+  },
+  {
+   "path": "app/src/androidTest/java/com/aurora/store/compose/composable/TopAppBarTest.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "16f64b1d50bd9390f6da0d3031ccf9f2f7b0ee65",
+   "sha256": "f0401181bde5817169c3c1d4b283a40899bdc43a8f2a76faaf43501b5c12a725"
+  },
+  {
+   "path": "app/src/androidTest/java/com/aurora/store/compose/composable/app/AnimatedAppIconTest.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c0dad41fedcb8db6ae4caa3b68205a07c2f582c6",
+   "sha256": "1f3f1e12cd920c5a6d506f989f13df6a8d8e10243330cbe84fae579662da10e5"
+  },
+  {
+   "path": "app/src/androidTest/java/com/aurora/store/compose/ui/details/composable/ScreenshotsTest.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "cf1aabd099aaae3bd4599b54a144c6b30db069e9",
+   "sha256": "791bf166fb0029f27816fd0056a93543be5333ae75e95e38b8b9e5a233c273ef"
+  },
+  {
+   "path": "app/src/androidTest/java/com/aurora/store/data/providers/AuthProviderTest.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "f9e5b2ec110c9b6b3791c61d97361a329b5e2bcc",
+   "sha256": "5605ae59159da54d271308d2a34a47e589e0fd3aa14b12d4e22b94f526294d34"
+  },
+  {
+   "path": "app/src/androidTest/java/com/aurora/store/data/providers/SpoofProviderTest.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1f7ef16db9550b3ebfd910d1d8e090d7e6aeb3fa",
+   "sha256": "4e0c26de1cd57c8f73833284d1431d85dc3f606a86b2f0882c1562344a627a57"
+  },
+  {
+   "path": "app/src/debug/res/drawable-anydpi-v26/ic_launcher_foreground.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "443f3cb73caf2c98046f3208a6312fa10d24f81c",
+   "sha256": "b09bb91f33930c0bf8df3ec6847d12194c900a56ffb6d7a6d4985a4ca36ff0b6"
+  },
+  {
+   "path": "app/src/debug/res/drawable-hdpi/ic_launcher_foreground_chromelikefilter.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a669236166891301ba08f0d976067f0daf71827c",
+   "sha256": "402c2ba742dd26fe132ee530c3f9d45de154dfcf2977ebe5e212e3ff5fe14455"
+  },
+  {
+   "path": "app/src/debug/res/drawable-ldpi/ic_launcher_foreground_chromelikefilter.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "77f3d92189b54dfdb5128e6e242ed435d06204ec",
+   "sha256": "3deb52feac71451b5dc7d5790587e32f36334afdaa1b508601c6681a3b42fff2"
+  },
+  {
+   "path": "app/src/debug/res/drawable-mdpi/ic_launcher_foreground_chromelikefilter.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "07551dee57d9d9a61388baa8b5b0c0194ad15143",
+   "sha256": "7404473362c139b8217c8644a64ee6aa1dc25c64ee6476c325b5b3bcff67d2af"
+  },
+  {
+   "path": "app/src/debug/res/drawable-xhdpi/ic_launcher_foreground_chromelikefilter.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1d99a5e0ed07c64ca43c0902e34930dd356f1d36",
+   "sha256": "fca6bf6d4593828db8a086ea5105a41ce753fff57020f13f498cc4b7eb777488"
+  },
+  {
+   "path": "app/src/debug/res/drawable-xxhdpi/ic_launcher_foreground_chromelikefilter.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "9374b522e8d033ef1f13075e0ae686b9f0623482",
+   "sha256": "d2a4b3c634ddbffb286319a0afb6a58cb8379a36c1fed97b9604b0597719791a"
+  },
+  {
+   "path": "app/src/debug/res/drawable-xxxhdpi/ic_launcher_foreground_chromelikefilter.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "5f75cf449a081953766a13213c7c69d9a225a3ee",
+   "sha256": "501f109e8f8937f555baa06d39c48905957e344e7fa513413171260ab32717d7"
+  },
+  {
+   "path": "app/src/debug/res/mipmap-hdpi/ic_launcher.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "8d51da8d7d50bfb4067b2d58ef99b9359e820b36",
+   "sha256": "9f44eda9e097205cf3ea18f09df48a615aca73d3077ce2fe952f2d884b7675a4"
+  },
+  {
+   "path": "app/src/debug/res/mipmap-hdpi/ic_launcher_round.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "8d51da8d7d50bfb4067b2d58ef99b9359e820b36",
+   "sha256": "9f44eda9e097205cf3ea18f09df48a615aca73d3077ce2fe952f2d884b7675a4"
+  },
+  {
+   "path": "app/src/debug/res/mipmap-mdpi/ic_launcher.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "452b04debb0523784257c213521571d0ead7585e",
+   "sha256": "97a27b0bfa31d6495fe89dda127683ec30cfff48dee0dce667b5f2604504b53b"
+  },
+  {
+   "path": "app/src/debug/res/mipmap-mdpi/ic_launcher_round.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "452b04debb0523784257c213521571d0ead7585e",
+   "sha256": "97a27b0bfa31d6495fe89dda127683ec30cfff48dee0dce667b5f2604504b53b"
+  },
+  {
+   "path": "app/src/debug/res/mipmap-xhdpi/ic_launcher.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "44d2ec2809acb5f74a77f8a5ed20989042e05d6d",
+   "sha256": "dee0347ec68571d41a8b76616a77390eb2768db04683b2285fdc451d05dd7212"
+  },
+  {
+   "path": "app/src/debug/res/mipmap-xhdpi/ic_launcher_round.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "44d2ec2809acb5f74a77f8a5ed20989042e05d6d",
+   "sha256": "dee0347ec68571d41a8b76616a77390eb2768db04683b2285fdc451d05dd7212"
+  },
+  {
+   "path": "app/src/debug/res/mipmap-xxhdpi/ic_launcher.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0144035268c8ba3672e0d0e3350f883281345b08",
+   "sha256": "da0c3e499a044e541c8ba47738d14425a598d3b15690b73aef9cbff8c7dcde61"
+  },
+  {
+   "path": "app/src/debug/res/mipmap-xxhdpi/ic_launcher_round.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0144035268c8ba3672e0d0e3350f883281345b08",
+   "sha256": "da0c3e499a044e541c8ba47738d14425a598d3b15690b73aef9cbff8c7dcde61"
+  },
+  {
+   "path": "app/src/debug/res/mipmap-xxxhdpi/ic_launcher.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "5daff3cb082cbb5e37191dd5d2fd18231bc1f5d0",
+   "sha256": "11d78e692824a17afb2604f12718e7989dd84fff398b3a7299cf102a2996570a"
+  },
+  {
+   "path": "app/src/debug/res/mipmap-xxxhdpi/ic_launcher_round.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "5daff3cb082cbb5e37191dd5d2fd18231bc1f5d0",
+   "sha256": "11d78e692824a17afb2604f12718e7989dd84fff398b3a7299cf102a2996570a"
+  },
+  {
+   "path": "app/src/huawei/AndroidManifest.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "8a0081798a302c9932766678c9993b6664a9e6b9",
+   "sha256": "840d4aa2fb465c8862378a3beee4cc85b0db71f412210741eb17997b8e4a1f34"
+  },
+  {
+   "path": "app/src/huawei/java/com/aurora/store/data/receiver/InstallerStatusReceiver.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "282ca3b0052a1ab18f948356281f9de619c3aff6",
+   "sha256": "c0dcfcd0c56ba47a1f98a43a52118a434142f36b8e3a9d69b7778a06e8eb0d08"
+  },
+  {
+   "path": "app/src/huawei/java/com/aurora/store/util/FlavouredUtil.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "82d54fb8b60301a0763fe1f3ba856b3e84ac2fd8",
+   "sha256": "1f20f5cd28da33f90e34fe29f35ce0270a2adf6292c11023b1b35bfcb4fe939e"
+  },
+  {
+   "path": "app/src/huawei/java/com/huawei/appmarket/service/externalservice/distribution/thirdsilentinstall/SilentInstallRequest.java",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "2e2dd80e1017bd0b11139e044969023b066421ed",
+   "sha256": "f8e6b1f777cd35345ebbe79616a9ebd55a59f28004cd89276cf5df4e52ac29d9"
+  },
+  {
+   "path": "app/src/huawei/java/com/huawei/appmarket/service/externalservice/distribution/thirdsilentinstall/SilentInstallResponse.java",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "dd7eaa2a0a7d9be0bff1a6d620507522d74cdb12",
+   "sha256": "687e854689c705f39a89239e5247718b2551d08266f6ffcf7ca835076b343673"
+  },
+  {
+   "path": "app/src/main/AndroidManifest.xml",
+   "mode": "100644",
+   "kind": "patched",
+   "change": "modified",
+   "blob": "0fdbd654a8191c9efe59954b42db8e858946730a",
+   "sha256": "5f095b465cd0d0199037dfc8fea4843f64ee63b8986fa3e61eeb11dbabf03a6b",
+   "upstream_blob": "55b5fa1a4462312f98be17604fb0b152f31196f5",
+   "upstream_sha256": "6163c3bfc2843a4ccaba07845b0221227e5ebf1bbbdc2012ef60abcab92647a4",
+   "patch_sha256": "59b1267a656cb376a04611e335a012ee47b0141c61d6375e5452bbe080086e4a"
+  },
+  {
+   "path": "app/src/main/aidl/com/aurora/services/IPrivilegedCallback.aidl",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "5343def5913b52d633792cff760209e496fe18a2",
+   "sha256": "8739f5e7c4ac182a7883901833bc4856b87ec55767f20439147814b4fde57d9b"
+  },
+  {
+   "path": "app/src/main/aidl/com/aurora/services/IPrivilegedService.aidl",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "d430cfe70e87fbe1a9a74639b9965e774334aa73",
+   "sha256": "a6f8761dea97dd8632b29c62ca3caa830e0bfac780308d9fee40bce1cf2610e9"
+  },
+  {
+   "path": "app/src/main/ic_launcher-playstore.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "92a70daffcf2c6406d69aece8fb92952f02a0a88",
+   "sha256": "7a9c4d54291d03b3bc7b4357fb52ba89c4a385bcaf1ddcec8c7c4a4f9db33ffa"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/Constants.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "9da5ddfde040dd1740b1bbd58dd9a17ec3574cb9",
+   "sha256": "c8095148b373219c886bd5683cd8eb5277f9394f31c9aa107d0dd0ca94eeb263"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/Any.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "5b85ce29dda83bdc9fd64de3ab967573a77c36c0",
+   "sha256": "d75d6ad6011bfa24eebe25375302ea26661f5df4d71739b10561d252ac1d9c58"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/App.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "9cda2da9794b19bb4c84dd48703b14adabb5b572",
+   "sha256": "c70d76788c8db3edc935fa5ca2a35afad99309f9ae73bdf00ca6e29a1413eb4c"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/Collection.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "05c586f9d81c40832631a70a83ed0c5d0bc69959",
+   "sha256": "357bee1913b63e2a3ef2cbe9d9e9b4804a8ff189ae84169cab94fffcfaa20247"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/Context.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1e17474c438a86a51963508a5b61560569da9ca9",
+   "sha256": "84cb62753ebab5813501fb9361da760731c5e41e22e5605d2a389418e108ca29"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/Dialog.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "f43330fae51965644ae0a0354b1b13832657aa39",
+   "sha256": "bdd7e4200b7cd455794350944bab25026ef0afd89b77382dabec660d20859502"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/InputStream.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "fdf9fcb77e361febb09fb284179e4a1b9063aae2",
+   "sha256": "502e16fe08c3cdcee136b1b445ea561d29c4f26650e1c88ff83dd31f204bd51e"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/Intent.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1d7b050e8c8f264d8dd156269cc1934d09d2b4a0",
+   "sha256": "44f6d5adecc9f0a3df65a1cebf24bff9f5625365eb32fa5b4192a73b3e42a02a"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/Locale.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "625c033a262615f2d81b22d8924af9bd00283baf",
+   "sha256": "ab30cef827b18db65c8e4f14c863b5c4be6b55d8a1cba999bbc59f35385c320d"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/Number.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "cad2f371d28d262390a417d8318b26fdceb15bb6",
+   "sha256": "4094252d4bc848fe6d0780185da4b32563c81394232c9352a561b9bb99e33aa7"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/PackageInfo.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "53637633c15111e4ab59d36c735208167c0b783a",
+   "sha256": "b91364ae78f0dbdd9c821a2add4577f69888e7c69a7761b9e44603c3050d43db"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/PackageManager.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a461554f6e7ffddfca77d4957086ba23cfe1cd87",
+   "sha256": "a759aca9dc851f83d4d708e5ada6be843bfbf9eb78619c60e2bc8816cd61cf72"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/Paging.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "850b0bfd568334fb1c187a280b68ecb532d28ab5",
+   "sha256": "010da58bb4d32f4e434315fb7773eea22a441174c5117e9ea5faf4f23ddb7ccb"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/Platform.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "5524725682de8ab54bc586405062bdfc9bffce64",
+   "sha256": "bfae2211fe1e449eb9f29c1f53ec9f69f11c3737c691a68fd841ed5f55eb4acf"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/SharedPreferences.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c4b67f3615d00eeb50997de7b5f0a0a33cf330e0",
+   "sha256": "1355bea51c2003396bb903c2d7ce6bf6fd2c020c379ca569b7b4a0df3677cdba"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/Shimmer.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "f0518a1ba073f0a13da0f929cfa509d51d563f87",
+   "sha256": "fe76fadc9827f26d8eb094e38fa8ed4cf09b9afcecbcf017a8da44be116860ec"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/Signature.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0b9e315831a560acfd6d1c98e68a9faa74d334fb",
+   "sha256": "aab9e64c539d8b490f0fec26a2d95e80c0eb569808446a7e336bb7c72cd1d0b9"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/ThemeEngine.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "8acdbe9e855d4d0d8c7fcb5481dc61f8180d1798",
+   "sha256": "664fbf10c115bbf7f6dcb938463b9cd96521d14cd3bc103ee155c82694384ec5"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/Threading.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "399cdf642bc9176e2d33aeb8bf1b2d3f2cd49c34",
+   "sha256": "71653d87905d18e34a0e8985eeda79601a5cadce1b6982107eb21876b5e3def2"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/Toast.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "2011596d452457965abd3985cf117700c7433a7d",
+   "sha256": "ebfaa77f5fc3dcf6fc0083113c5f8a7e0a7bd17426c0d73c70cd6cd56c0d9e41"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/View.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "ade65106222344d7cd8f594b8dea4bfff337031b",
+   "sha256": "e7a92d9ae0b4b5566638d3844dddd7bef8e665c0ceb4fbe6f275dd25bb6ea831"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/extensions/WindowAdaptiveInfo.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "43b715bebd79eddee3c090314573daad076db88b",
+   "sha256": "4f4eb0ead5631c4545cd5bca82b2ff0766555df3ac47e285c348fd5eccc20ae7"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/Aliases.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d27aad35cd9a11f6dc78338dc14fdb24dded0626",
+   "sha256": "ca51166685884f39350c1d354b364d9a881386422429858438afa38fc4f9287a"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/AuroraApp.kt",
+   "mode": "100644",
+   "kind": "patched",
+   "change": "modified",
+   "blob": "e95af8b8f68002912d951d255907f5342b078e8c",
+   "sha256": "6bee232fadb3aefde4a0e32f0c5b522704b211119ed0d5211b1aec5f072f035f",
+   "upstream_blob": "357cbdbdac0cce42cd0ad543a0624aaac8fa073f",
+   "upstream_sha256": "6b80832d2c105692d9e6a1094eb02b26807ef60f07cfeb02c1dc65b28ae3e327",
+   "patch_sha256": "076faa1cd2c001bdd2fb10e27731ed16cb9c93d1d7d8791d630833d1d7aaa653"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/ComposeActivity.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "cfd7976a377381d3a150db7dfa469107e03f3593",
+   "sha256": "255c6f639f774bad528581cde1ae7b636ccd134cd94e5581733edf6c1d9797df"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/DeepLinkConfirmActivity.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d7543fce5079dec32271d5092475592f4e0f3281",
+   "sha256": "2c1a87ffdf242b7fa4151b000bcd51b337186e7a3f4925111242996eac896d38"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/MainViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "8d2d6513eec002cd6b3884af29066343ee5064f8",
+   "sha256": "5c23f802e9dae6f0200470f33492938dd0183fa5f69c273198f727e515e95d25"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/AccountListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6eadf87317aad71d53b2ec007e80d0b3db85d343",
+   "sha256": "7e9b3709f52d771988123810bd24a308515e83bf0739e5fc52f9972a5e0ea442"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/AuroraListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "554d7620438b7c006c6c324b3943eb73dab9cbb6",
+   "sha256": "5050c49050f78474f5f5506e002e450e75829133fc7704c478376d5db5717022"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/BlackListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a5744ddf90a072e242bb82804e161173a2c52a6f",
+   "sha256": "0cc238dac5c2bcfed50a9152618c28c3b7405dde6b3815df458a2904a925c660"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/CategoryItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "9d09ce11d7029e0b24a3d4c073eb0d0f25af51a4",
+   "sha256": "6da6e59d8d518adce672c1d4e588fe5335b52fb10ab7e9dfce621afbe6ec1fb7"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/ContainedLoadingIndicator.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c4788c2a4c45721f82704882526dfab03158bd0a",
+   "sha256": "2b862b429a9ce6330dcd9a9b9775f06f0295e94b5fe6fe1407e52855b34d4727"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/DeviceListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "5ee652fe2455e98a5e9b9dd4676aea4ee97de4c8",
+   "sha256": "2565dfad59ec3edd7ca6607b1e7196b9aa17e798c765e0a66718926578f0e697"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/DispenserListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "8b663c2c65395b9c694de633f7ebc984c690364e",
+   "sha256": "aabb081aa18854e08b43dd1c87212cc2ebc9677e4b4bc515515861f6acc4239b"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/DownloadListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "570fe96e04c04e70c6c70dc8857f9c9134e4d788",
+   "sha256": "0137a9466c76575209fd9f80121419a65b707deb7ef4706cbebc31377f9dfdb1"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/FavouriteListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "60ee8f0ab30efd520c8674cd0c1b2968ea52efae",
+   "sha256": "1d77499a5542656c5f2bbbbf0018e1b90c317b5e01a79ee31d743a1fb27cc389"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/Info.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "2da3077a183c55e7423054053cb59f18dcb014be",
+   "sha256": "3140f190e8112fe0f9125dec562860a2e232ab38019c3ce72643855cb81fd3fc"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/InstallerListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "ce925ef1edfece06642c79f1c22b4481a09b7625",
+   "sha256": "2340199cfd6ada4f1e929bf78edc327ac2861275fab3d332f000fec514fc7c2a"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/InsufficientStorageDialog.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "99b9e0b22294a8965392b330d5c096aeda1db771",
+   "sha256": "bfd345ac4978fb62cc01f3b4b00ed7f250b6876954257b68d19dd431cf5c5478"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/LinkListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "443950ec527bfa6e192a8244d8282ead2469e1d1",
+   "sha256": "0406ba8142033ab4d043ac89a58bdccaf5dff0942422d21a90a97a92d1f49b24"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/LocaleListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "63d8a299f3a1aac3f3d29f6b515b12c16a62424c",
+   "sha256": "99bce180b071c038face4cf82cd034208cc2671685128ac3b2fd829397cbe002"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/Logo.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "e66384e19ca6f9b0065fddd2f09adaa19a6d916d",
+   "sha256": "3450c4245ef1ad41fc2edc52413386baafec0becbffb536760bec7f8e04d1250"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/MicroG.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "188efd7cb34d796b2fb480c59e81ef6aab081847",
+   "sha256": "ea875dddb5f6952d4a41fe2d43e686c57880e8866a6a6eba59c723eb4045dfed"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/PageIndicator.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "495a8d2bfbc25042c4442f244cac505db4a4c86c",
+   "sha256": "775d0cff0f85a3ea8d26841923b1310c424f2872b4ff9ddb3f9a9fdcb0813d3c"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/PermissionList.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "2978678fe23eccf3d6d5595c3de26a32794fcf78",
+   "sha256": "c15ef692a888b29e652d8895307be7f8e6800a39f60f5e4157f9d88a125cbfb2"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/PermissionListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d1ae1304f648a95248eaa87b07a382e0f95970de",
+   "sha256": "aa6ce18359b2c9664ff2fc636053c1159f61087f28fae5be16351c5c16c056b9"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/PermissionUpdateWarningDialog.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "ff832dfedb46c7a2fd06eabab4c70f2b3e951c7f",
+   "sha256": "5cdde6b470a2a576c181d5e7e8960e40435533871e471f002534e5adee81ff5a"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/Placeholder.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "9abf5c163aaccb3514012bde4f0236a7e7fb2d67",
+   "sha256": "709ca0439e124e5eac87bb43ec239ae1a37e724f929ccb1759a6be082d4aa2fb"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/RemovableListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "60d1049678f51eb22563678008947deb41ac6f03",
+   "sha256": "e7517e1ecdd7e658de6e37ef8d97fe3f6181192b20a6fdd5f48236790563ce9f"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/ScrollHint.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "f73d9a191eef0800f552e6e00f279e93fcf23031",
+   "sha256": "3a3eebebc9da64a3afc7c0ba92206842f19a2b5730c3a8f3838c8060503e42df"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/SearchSuggestionListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "5e9683b11977eeaf9e9131fe5e51fb43b8845c3d",
+   "sha256": "0759feed0d51d13dbbf89042922720c514de7f873a9fea05dbe1571321068cc1"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/SectionHeader.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "9957c1d7b44262448ea2f944ff26422267b77ef9",
+   "sha256": "5a19434f89e494698a45b21de6f3f7fba6183e1ea8d6c23b01d1ca33c0e5f0cd"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/Shimmer.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "4edb5519496a4990fbbfc2d734c998b812eec1b5",
+   "sha256": "3a7544def609897312c2b93a45b7e9746e405023cfc819531eef5d81e98ab8fe"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/StreamCarousel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "940b90ab472445c4457cabb9e15f3a171aecca04",
+   "sha256": "b8ef06e1737df89ef6bf380e563abb190873e0912013d03a6f246767a06bd85f"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/TextDividerComposable.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "aa261b800a9d7b0baa0a568fa5b9c276b833dc49",
+   "sha256": "32d3f21c0796e2b15e5f17427d9ad7ab386acb80b098fbfbea61c32c6fecdb48"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/TopAppBar.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3f9ab47133e4f085d5766cf91f1c3a65e26b5e54",
+   "sha256": "5c781bd765bb61c868d8a7fcb6677668b9e18580cfa07f3f53c9e2bc2509dc96"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/TrackerUpdateWarningDialog.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "156870a329c864229108389cfbe1d8c22ea960a2",
+   "sha256": "44de41fa0720a68d2a8acd7bca090bfb52a6a8ee42930ce689731bf5b08fc5a4"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/VersionChangeText.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d265f1a9800309456c69300fcfb05eeb6eddb1b1",
+   "sha256": "61a1723ceb6057c0e203bba66dd7203824d22cc3672bfc6b3890fa67f6eb1241"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/app/AnimatedAppIcon.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "43cfae653cf6391215da3445d697e599107a6a32",
+   "sha256": "0f47a30850a7e8c40a87be50609ace1115029f519dad163de6907aac9b9da66e"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/app/AppListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "377a3d546cb21a4792628cafdead8807b26c3e5f",
+   "sha256": "b93b4afd40995bf7c252ab8b2826a6b468efa97d5a3ac4aa29a481262330effc"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/app/AppUpdateItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "7daf95f50e8e483232e4d28492eb23640ef42af3",
+   "sha256": "38349568539951ed036940f1268f5a9d5e14a1237982ae6e33356203e4d16668"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/app/InstalledAppListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6de70ba9f2cc21304c9041ea77de6f64076142b9",
+   "sha256": "9da14c55e6928abf0470c9d56d1aa3bdeb0e7055868743c3c9142f69f1ca65a3"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/app/LargeAppListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "07136f218826e31eaedb6da8defafe7898a3f53f",
+   "sha256": "87b8100691f6e7a14c43605f445c447404c6b78e2e2ac801a6448ec79686eadb"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/app/TagListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1b0ccba4d03f5c0c8f405c5266f83716b53f8f4c",
+   "sha256": "4ae96ee45b0a156044e96911ce103e405b48955613af1a6ab20482b3234acb80"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/details/ExodusListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1fd5eff1ae4a5f4644489d3b5dde4c8b996ecac3",
+   "sha256": "6a4d076b30afce4a13b8c84178992b2624ca38b20cbc2622bd2aa514f1391972"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/details/RatingListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "202cb5adc8c1ae81d5b46c58faa11f6e8ea021f5",
+   "sha256": "6ab1b523f3f33d900907b9a27d68db2659589c225d46fc83a0c3e0af33bca14d"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/details/ReviewListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "77b8526f8b349bb9986bc77d2f1a38b88acd8a9a",
+   "sha256": "23ab6c8c20a30356b285f34d05b5c37593a5bbce2d128ad56a8145de4451a351"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composable/details/ScreenshotListItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "47c9d453c707834347fc6bc20ea5226860eded96",
+   "sha256": "209818331b01b338ba4a2a65894cb8d8dc6994db5760e8804c604d35fc1e6d10"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composition/LocalNetworkStatus.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "46d30dc6d0b0c84e8afc5cfa305d514fbc7b8a51",
+   "sha256": "a88012e61ab4054b03656abcd33d888e98b9e362f8054ed3c5e6be6f9e71a295"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/composition/LocalUI.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "ef15886a968b1ed6672f2956430cbdac3e4d9a34",
+   "sha256": "bca99eec853504e5d8165b1ee019b0f4f80eaf8ae16762239dd8bdf184e595da"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/navigation/Destination.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "15070c28009d348e87a93d7bb09c7b166417e660",
+   "sha256": "1b58adc97f43ef1dd7ad17a866274ea391539aa74ebc1258a88f8b610a5c4a46"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/navigation/NavDisplay.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "96bfa5f04a57eeacd811929b7981f25affaa21d9",
+   "sha256": "99d1675ed0bb125931d0a3a77600f8db442152bba47758bbd62df589d358b61e"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/navigation/Screen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "566b07efdb225021a0a5a8a22279fa4b1c9b536c",
+   "sha256": "fcebe620aef22fa1a0c56b977f749b3f73cf140b5e704505315c9f008634d76d"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/navigation/StreamClusterParceler.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b92b688a85603a90e3c2cb06d50e1b03ca09180a",
+   "sha256": "2212952c89559795731e053e5c20ff1536f3eec122c91bc1851af29fb85060e7"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/preview/AppPreviewProvider.kt",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "f00e73ec29b5aea73077edea8aaa9f5bbf8ebac9",
+   "sha256": "833d8eecda9effedb8d2a9765d2eb9a9cad045f540a1468fba8e268cb2db3f34"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/preview/CoilPreviewProvider.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a976ee99e827dc58e54265c66762471c87b1037f",
+   "sha256": "4ed451171a07b28dfe06554e95d83f118cfe9a05fff13b4f8a8ff26380815ce7"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/preview/FavouritePreviewProvider.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "104b0e3d4b579cc89b3b7ec6ad635ef3025f1c3c",
+   "sha256": "d8190ca6e012ba3cb2183b9abc480f12de4860591ddb74a48cd17352b79c9d28"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/preview/ReviewPreviewProvider.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "ce0fcd28cb9036f0f45589988732472a4af0a158",
+   "sha256": "2d6a783cf8ac3803810a09148cbdffba4a39711623f28818e672f8bf897354dc"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/preview/ThemePreviewProvider.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "4d8ecf79bdc9a3cb17e01d8b935c28b61cd8c070",
+   "sha256": "66890661351f781adafde6de95591ddbe76fd97c2dbcd737448b243aab2a99d1"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/theme/Color.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3995533e9a76d140760c2a720197cebfeb4418ed",
+   "sha256": "df677d67ef4a791aec522da07d09e7f1b3177d5c38750b76a3d3bf2785724c97"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/theme/Theme.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "2740ee7249bb88f341415049f91c0e9da4a16e7b",
+   "sha256": "6c6d4021793a5ae10fca1980494880469d5dd3671d8330477d1b780fc9681606"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/about/AboutDialog.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c404c666d8195f1b0465ba52ce259eaf391062ab",
+   "sha256": "bc8b9ee90a418be3565665e21e5f969b2df30f244aa5a65c6a391fa418b17e0b"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/about/AboutScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "modified",
+   "blob": "6ecb46a8b7d9a6982c94f65695eb8b57b51b9bfb",
+   "sha256": "b44ad9c39263740dc6f8992255b011834831e09e1445a3e7dcbff86b3c5bceb3",
+   "upstream_blob": "5516d72dd6d23cba0a8b5f5588573acb8c99cf6b",
+   "upstream_sha256": "0918cabd67a634a594e09657cd85469f17b6237f6bc725de4a87be39af2bc159",
+   "patch_sha256": "ddfdc3c34fd3dc6557bd2cc7cd7a557be2174a3d437b25769fe8f66f55634fdb"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/accounts/AccountsScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "045f31ab069c9c5e76c56e7a6bcf58888210831d",
+   "sha256": "372c4ab13ad63a8de01d8287ae690aaa96dc8c552f8ed5f0f346708943e0af04"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/accounts/GoogleLoginScreen.kt",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "03c414267bf4829e15a592d5e62535f7650a1334",
+   "sha256": "fd82fb007774d7ebeed5f9063869b422ad247ef0043ed3418da7f232f011f8b6"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/apps/AppsGamesScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "5686c1e17fee30d23f4e0420af7acad0cdf845c4",
+   "sha256": "f6a53c68ecef622934a715f30a9e83d792c506d396be8ee8c2889b03012a7543"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/apps/CategoriesPage.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "784f8517369eb204e7e2bb0c74d591c41a9c869c",
+   "sha256": "e56dedc1af5fcbe5e5490205a2c24db761f32b8133aac20c7fc7e683d4fff823"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/apps/ForYouPage.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b129d34b2fdc8b06f4da71ccc39e10ec12b580fa",
+   "sha256": "a94f419e93f1ca15d60c20e4fb7df57f23992c7aad59477a511bb8766976010b"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/apps/TopChartsPage.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "486abfc2dab985c9bc7bf9a1153058b6e61ca260",
+   "sha256": "ddc7ab60524925603bd3b4b897202ebb25e1c3a21901e5a0f1249b2ea0b3461c"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/blacklist/BlacklistScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a5713aa18c9b3bd277eb76fcd0b42ac7355b2cf5",
+   "sha256": "c9a06cd49e5c826c642c674d1c3b5d90fbef9be42794c6b13b3bddbc02687d1b"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/blacklist/menu/BlacklistMenu.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d5a743d35fb91b37d811e4252404cbeb81d6b5f0",
+   "sha256": "60fd26ab2e2e4addfd2de51136615762f7901c4520b9870fe17c50c4e4b5c9b5"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/blacklist/menu/MenuItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "49d313d1208043b3d76abf3d91c5b38a7fa8e029",
+   "sha256": "718de11111b3f326b4e95aa43944700abb52526c7144577b2fe8fb6ebf5df465"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/commons/CategoryBrowseScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b28c1f057161a8e370bd71bf900a0952e452bbc2",
+   "sha256": "f21bef82580fe4c29d306b7b8a971588317b69fc7d8a4f7572f8d969df7f65ef"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/commons/ExpandedStreamBrowseScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "954fa315daac033f2cdcfe1359e35a2cbab14c1f",
+   "sha256": "9800834972ec86ede36df55ab0df0cdcc942ea8878f41e8d635b65f65c863479"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/commons/ForceRestartDialog.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "e1f8f00a1919d85dba077396f62f34ef40faac8a",
+   "sha256": "519db64dba5c2dece8af535b42c1a6d1ff18684deac1b0ee94f597b3431167cf"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/commons/InstallFavouritesDialog.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "2873a29da28ea060f485b57eeeb4c5206741be31",
+   "sha256": "0b65db6f4fa7c60c330cb4c770b84c2a0e99fcb2dac3f376b2ba98a9eb68174b"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/commons/LoadingDialog.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6f0fec34568d95945e4b9f74ab5a6685bce979e9",
+   "sha256": "7d93d0f2341918ed6f79f479050ecb653edefeffb501bcb883b2da5a3e4fbfca"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/commons/MicroGInstallerPrerequisiteDialog.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "e1754262962a1bdb6936f825f5857f952eb4b77e",
+   "sha256": "28dd369d4f28ef22b64976471a60e5f219d9994dedf6aae799bf6ce827c2af94"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/commons/MoreSheet.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "416911a27c829a6c6eeaaeb7931ee853a40ffed5",
+   "sha256": "e8965760f165403c75d6374556f2865b28b436cc8d844d354b0ae85a9943a27a"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/commons/NetworkScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "f14143b5e51854d93ecfbd2ce422ae4767a365d7",
+   "sha256": "5db6bfcdfc816864d178a31ad23de6c4e4160b698274ff42e78f4fba5897e483"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/commons/PermissionRationaleScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "8a4853cfc8ea351547e9605f51b5efd6a787ceae",
+   "sha256": "6a8efb4c65459cc97ecd6ae1d71e1430208656a3db2362a31d8154ecd6566d64"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/commons/SortFilter.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "05eafb44babf7995929e05dfc40939e24f13ad09",
+   "sha256": "d974d8ecb424fc16590a42f0d5bc7f541eb40453cc6ebc064c41ea75339675f4"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/commons/SortFilterSheet.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "ee9f91b1f5c011607c72c28cb7f9271d6b755eaf",
+   "sha256": "02d778a8b94955a5ce2c7ae64b97be02d46783d362235ee3ce21ac3c71cf9f1c"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/commons/StreamBrowseScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b6cd29ca59a41cac1a619a70f9751c6ddc4528d8",
+   "sha256": "7c5764d871ff3d926914cbccf7200ba32b2de53a73e317dc93258b66024cfd8f"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/AppDetailsScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "fc045bf7d7a0c8e4f694c9b1e9affd8205a054ff",
+   "sha256": "c84ddca6cde90fa5f7030da7e5bf40a14d40168f4a75d0ac7326a624163ab1a5"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/ExodusScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "bf535debd6ca09a4a96478de7c1fe5e376daa6f6",
+   "sha256": "1dc517da0fee9126d38443a87ff0b0f1cdd6cbd85f9d5bb3335e63a88522385d"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/ManualDownloadScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "18f27bfce8dd198189698c0743e54338c04d6066",
+   "sha256": "dae84de676e64b71aa012de9d04d395fbf6a10572bb214bdee121dca54aab454"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/MicroGScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "8f7187cc09898da820f2bfe1a04d2c378fe85f99",
+   "sha256": "c29be02b53f63311d77b26739dd79bb5553cbdb608e46b31a081e9c7a093db8b"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/MoreScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d97cd9182434d3ae4052ccafb7ecdd6d0985cb0a",
+   "sha256": "24c58de877a7d6e6aaedfcafc095c6a530bb67a1638b995121c69989a88c7072"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/PermissionScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3254b960e4049daee8f45852e77f4e81358f0cf5",
+   "sha256": "a71223234e86753f62bfd4fa027e3f2211f6803f8d6668d2d6538536ac664614"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/ReviewScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "631c2b4cac6350c36ee27a89626c91de02223f56",
+   "sha256": "b5b3b987c2108f4af50c3f701d84e965aec1d5a0322df7fea62af007992dd952"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/ScreenshotScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "e34b521a94bb892c0bfb6a8449d81f61252d6411",
+   "sha256": "753a597f5a4563a5c6353ecfff8a21b743e8b6265dcf835053cf30708901e248"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/composable/Actions.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "002d245baf859a5154a6d11cc5068032a48c5da0",
+   "sha256": "22f303b292ee3b64fb0df9ede9f4483e13cccef2f8e29114fe49d456fe512c75"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/composable/Changelog.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "600ed632f16922a53da0c73f1fe3da28bea32059",
+   "sha256": "a6b2116d4d14521af368ab22ce365022aaf35354cd2fe62c8e23e360d023a366"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/composable/Compatibility.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0e036f80b92bb9fe599a4ccf01883161e8e4b68c",
+   "sha256": "0aefb4c61ce61bdfca07978df7a1b5f304c7c22e7bad9f21473ef1f12734d7ec"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/composable/DataSafety.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "23a13f2f3c11081c45db31f86d476471e14fce42",
+   "sha256": "50ea7c2e2fec2a00aa1305997b4f06c841dd24990eeebf8b71befa35eaf16e3f"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/composable/Details.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "724c645f59dc086f53468a684978db54d4276d55",
+   "sha256": "77121fd8dd3eda6e0752274ae422ab7794cced241a009831eff616cd10028350"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/composable/DeveloperDetails.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "7a5855da1d5d2a6fdc0cceb21e9b0217d53603d8",
+   "sha256": "90f5165e6fe3486c157e87ed93897b0561b90efa8cacd1a4ea9814cb13588870"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/composable/PlayListing.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "905cc9a693b15aba3f63909a692c4c5846c8881e",
+   "sha256": "d10b0696e12ac711dba0ba6d7cf6b72983d4d7f154b63588607c776e0c2e0f43"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/composable/Privacy.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0fdaed4b508c39b20d02f55c9ecd9bc14a34d28f",
+   "sha256": "8d50c872340c71e4781bfe60ccb7e2ee8fce681182106da62cef43c35b7b051b"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/composable/RatingAndReviews.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "025595cb90766cee5bd9cc2d9177bbf424135725",
+   "sha256": "535a807e2ecb99bb16adf6bbde69f74816bb774afad6a9e2701b2e90d58eaca1"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/composable/Screenshots.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "2836393163bdb84efadb5b7d20588e8c42e302ab",
+   "sha256": "4fbf8706182cc4d2947e2f36e2cd9789748d2ce2fece27722500148af17a8713"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/composable/Tags.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "4eccb7643c34d85577f44cd32e4d4bfe31d5cfa2",
+   "sha256": "a225ce796a4a55fe1abb248e94d4559f66e3c783a279363b488064f5993dea32"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/composable/Testing.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "7dbaa24b7479e2cf26084974425b9fd863a11521",
+   "sha256": "657234ade5f15728139ed58e2b26fbc6085af3ea8db3ff94d37ead3619f7bdef"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/composable/UserReview.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a73c37ba97d61b1ce0cc4cad79df00be8b9202a7",
+   "sha256": "8a05a3feca3be837a62d3c644ededaa8d76c18989f9872f7bd436183dbd8a84c"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/menu/AppDetailsMenu.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "02a35f7d01c5a80aef73ebd73491feab823c69fe",
+   "sha256": "2d4d707d381a153307a2a098681413ce49d903553a9f89f07c3ad87871daefc2"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/menu/MenuItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "35df8c6f7fa28f7d6b0bb2fbc0ef352b9d179e43",
+   "sha256": "de675e0cb86944edb354a0508dd50ca6b567b6561c5ba1eaeed6f81cdaed16c9"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/details/navigation/ExtraScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3f1e0f18187c3bde2f90bf42ab9d62c2d3a76a87",
+   "sha256": "69c40d6ae703e1a9b77be8c1b7020131efd02aaa804793e64d57d14307d94d2d"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/dev/DevProfileScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "fb365c2a90111d16e029653d79fb4511dabf83a2",
+   "sha256": "52f576980252ea965c00ce18478c89d2531342d063b3c8851db4c38b8f6d7ccd"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/dispenser/DispenserScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0896c6b5dd9dda52cc2c8a2bc02435ffc7c23fc1",
+   "sha256": "f0f584122005e1f192c47d19fe3c40f58675fa3652d31b7c95c4d028ce6549b6"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/dispenser/InputDispenserDialog.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c7db04883bd77ac7bed169cb847c533cc42f2f2f",
+   "sha256": "83332d98d490d8c9574db82823fca1fe8f94961b44a18cc3a7d16be184836515"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/dispenser/RemoveDispenserDialog.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b0ecabce6007a5f3576c147d2db455351761c094",
+   "sha256": "8c8ab0dd5f6d7b81d3a386b23172c7c274c5fb82435deb0eef91384100d00710"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/downloads/DownloadSort.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a95331a9be8d7e7afbbbbc7b659c4ba05edba82d",
+   "sha256": "137edc32ba0897637de4be34d13868ed82cf3be2b93065783cc032bd324680d8"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/downloads/DownloadsScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3c36aea4b61eecbf0cf9886222cbb0e39a008d8f",
+   "sha256": "c61a3554c2b9e0dfa31cc8e0ee3e07cc936f09c58f4618c5d424b488775ead21"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/downloads/menu/DownloadsMenu.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "64f331bfe2595253c1f03b83ca6271fc81ea6744",
+   "sha256": "f048dd413211896bd3248eff933e2ee40c57149d862ab687d91cf31317f3fcda"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/downloads/menu/MenuItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "05517e9343ea71c9c4cc5ec25e7163e816a32b40",
+   "sha256": "68eb7d5233612193c8befd4cf6eaf95dc6ced582a40ddc8ff246d60b1583019f"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/favourite/FavouriteScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "2f2b837f6781b43bf0cd1d36118d1867ce08d36e",
+   "sha256": "0c4fc9324671cb62c5c6083355b52c09a15b0f52047d3ac832f076ec5a9fc508"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/favourite/menu/FavouriteMenu.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0f6f8d4d03c14eaf5ef2ca6f288f96e9de6f3595",
+   "sha256": "83cdeb404303b5ba921dcad2b083f7ed0755730cd52f8c0d27ac8ff8e6df9eb3"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/favourite/menu/MenuItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1f6aebef2a6a03494dba1803e6ea752f57a7008e",
+   "sha256": "f1f41d4b6a15773b375b1d82de8e80bb77fd8b0e1723c09430d6ad82f8b78834"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/installed/InstalledScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6dd72d72befccef34257f2d69761697c111e8bad",
+   "sha256": "254e32baae2dacf9f0ff8dd312d4be1bc041f7137e7ac88db504255d6b5f3b59"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/lock/AppLockScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "41ed4880258509081a4b423f81fddb36fccb9229",
+   "sha256": "9129cc328b12e4558461ba9f3790ffce7235861d316c6f8dd656e406ba27135a"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/main/MainScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "214b05f7eab4a067a1d6ab9697f092dd029ab607",
+   "sha256": "f05da71c17c071775ab0576146eb286cf5eecbedbcd633160f3c65745e0569fe"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/notifications/NotificationsScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "29f034d16c5e6f03e7d65c60cab3957caf5fb4c1",
+   "sha256": "434d059732ba03eb45a00c7fd9d0311192f205b80796e3fbb6adf1e7d3735fcf"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/onboarding/MicroGPage.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "29fd8177e5901dda4a379ee96f52531040771f12",
+   "sha256": "e8f240a92ba1cce618990658514d45456a811f91944847138778b9ed9b5faf5a"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/onboarding/OnboardingScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "53cf10dec90eda317519e8f722baaeffba7399bb",
+   "sha256": "94197de54c1e4b079033d47a75174538d3412132885986a00970b5ca83166b8d"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/onboarding/PermissionsPage.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "21201774cf4459bc85b7ff1fa7a5a812ae18419c",
+   "sha256": "9adc476667246dcf53e146df4a9d40606947fb96b1de318b1f992a4a4426978c"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/onboarding/WelcomePage.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0fa9d5fe69a8d13bcd5ac075140845d00eb6bf03",
+   "sha256": "d2bb407ca95e46f509928c626755cb8ac8d6627cb9d0776654b1d78cd4963482"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/onboarding/navigation/OnboardingPage.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "35ae683c97522572548e3e9a912ad0766d94db75",
+   "sha256": "3ca560e57522ce41d0ca204aa4ec52a2392595051c5037b789c7699ad1ab1e56"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/preferences/NotificationPreferenceScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "f4889cffc4b644e8615fa37b7d930f85a1d014b3",
+   "sha256": "fc0eaa73118c28a1d63ac6c18f68d9801a650d66364d4284329d779fda5911bc"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/preferences/SettingsScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c55c4d76d1fdb92ef9d0f7e91a4c4292a7b55225",
+   "sha256": "d75e645f1beab0855e77061167a277b8ed962cd5634b086725aa414dce1c8ecc"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/preferences/UIPreferenceScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "62fdad6ba5aa2bd61c7c61e49e2c667f7697e9d1",
+   "sha256": "5489082018fe9685c96ae481856b076b834d05f6228ea517ad5078ba1580a130"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/preferences/installation/InstallationPreferenceScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "566d3d925abac39da652b4972d755b586fedd618",
+   "sha256": "1716132cabffb5aa0379e5e219c027a6b4e3651ac5c220fa18176b5020a678aa"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/preferences/installation/InstallerScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "153e1865910f4b34856badeebb6c7167052c40a5",
+   "sha256": "2eccf214b97dbe8f4f0911ad5467dc1999bb6cb1fb73d339792b0604a5dd91a8"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/preferences/language/LanguagePreferenceScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "e20ccf77d8a29052981d3180cbadee404875aa82",
+   "sha256": "dfcdd625fa905c6a4036573d5e14f60f509d9590721e1dcf16122d2daa3975d9"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/preferences/network/NetworkPreferenceScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "930b7c141853c324fd90e9b695d7e51708da8028",
+   "sha256": "9259c8c1818c9652e2ef78582bbb17370d48da7ec2c5e79f524ce1205db5d36c"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/preferences/security/SecurityPreferenceScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "77fa2ac5cad0d122e8c29d22bad54338d0336819",
+   "sha256": "ae33f8082b371751adaf72c1b94db501bb634f11b0a232db8836fbc8ea95158a"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/preferences/updates/SourceFiltersScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "9c9ac0458ae327d87323e9a2dfa19a1d2024e1af",
+   "sha256": "4abc344f7ff24c5e8dea073e8b15dbd982e5aadef874260ecdf0f991e7106020"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/preferences/updates/UpdatesPreferenceScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "fd88371fde2509ffa3946377242dd620c6c89614",
+   "sha256": "71f403f43a45f0f03e07c291fa7cb351326adc95bcb5d9b988e59c57a8da7aec"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/search/SearchScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c28d7f28c03d5e97523659fe1d46937026c7ad44",
+   "sha256": "9f7aa0581776bc609698e2bf41ab9dddcd619d7dbaa5bf885da694de54fcfe2c"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/sheets/AccountActionsSheet.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a11fa0783ef3c0f61f5c3c25c042854103f99b44",
+   "sha256": "a9f1730d837507d0dc33800c83a04fd12b04bd4c587aac807783cbdf56d06132"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/sheets/AccountPickerSheet.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b9b075b73b0feb3941e33c1fb1f30abe28151968",
+   "sha256": "77878bd35dbeaf076f2a0fa272cbea0b8a9e18688da87c410876af5aeef23389"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/sheets/AppUpdateSheet.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "ec3c16045e70c91ecd697e66dc817059b9eb4964",
+   "sha256": "33abe961f0e09c5dfdfdd9ddce6dfa79932487a8956b8f7e9929ab88bb1eba83"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/sheets/DeepLinkConfirmSheet.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "f8d91b2d014946db5242613331a00d9c2bedd2cd",
+   "sha256": "34ae82e10ce6e3dd9e1ed3978f727444a098eaa9f7fd0c27330017e27bc81a76"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/sheets/DownloadActionsSheet.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "216f9bae8795855c0cc81fd79f6bcf7b2294c8e9",
+   "sha256": "b91a5a962bb5ded1e1f4d12eca8863e533d826c3c75df77d5944a316473807b9"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/sheets/InstallErrorSheet.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "626f56bf49d3328df6c85cd9d3d3131bff6185c7",
+   "sha256": "89f4923973cf55dc1b3000c46512744a66b1e55dd2eee642bb76b5e86294c40e"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/sheets/VersionPickerSheet.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "60a734cc74236d6499d286cc926d6780259ee654",
+   "sha256": "04d98cff3ff6bb008b97c85eb3ade648c3dab0d23c8d1127467719b6ef9e7d9d"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/splash/SplashScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "745d622d56f4a17cb7583f4f483e2a2e3176d502",
+   "sha256": "dc3eee6b33d3206b7475aa98d77dc820a4498d5317fcc70d9dd4fc2c9967ad74"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/spoof/DevicePage.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "fc6c4a8b3866a7543e319c74991da622c5f2c7ac",
+   "sha256": "6151d858f8765f27bffa351d806b187fc598a484c61ab1ea212ab053fe1f86c8"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/spoof/SpoofScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "95ee138c698698f0d1395b4f9ca638604c86b913",
+   "sha256": "99b87d61088a040a97110941bf11cbe94978bc2aa5b6f96a303c23971d1e8d3b"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/spoof/menu/MenuItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "31381777430555422d9ffcafcfa38672e3802400",
+   "sha256": "ceecf2c211e18dd2e523ec7f42a60f7dd63dd5e1a936a33d163d93498fff6b36"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/spoof/menu/SpoofMenu.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "fe139b4d6b2c2961a2666c9617a5b3623d784778",
+   "sha256": "f1960f73bbbda47bccfeee2ee82514bd5cc30dc985003c0be3d60fd6f0afadcc"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/spoof/navigation/SpoofPage.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6ff59279e6e061da610a94fe2ebbbabc3ec0c1e7",
+   "sha256": "e174bdebd57796ea882941eed83f91f8f016c6171cdd0f60ae79b58816f9ea52"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/compose/ui/updates/UpdatesScreen.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "96dca39363654d7abfd43e14238443e7006bcb0a",
+   "sha256": "9fe176591edefc7757ec5dfe253057f98f18a5f006fd8d52e5438f93497a3615"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/AccountRepository.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "2a50116c20c9d06aa0b63e047b0c8fdf4da104e0",
+   "sha256": "95726ba2d396f0256e0f3b4de699450c2c532031c64aa078ccf6ac1e2c255aac"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/AppLockManager.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d8253f90893ed6279fce1c35524ea06fab7cc1c1",
+   "sha256": "f1bc0c603555cb783d12b0aaaa9b55e8be041721a7f51f5f3cebb6777284cd85"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/ExodusRepository.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "84d76cab92d3042e670ff420835a72011ccbaa9c",
+   "sha256": "eeae2ea5b7234b134d8df5c386eeb35b57046324930f3d56f5ba069292227262"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/PageResult.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "280735b5bb64a4082fdb85800f049b1a0280cf1d",
+   "sha256": "cb0f5db99f0d30de397d5a7db98da69991d230bfd88ca0852feb269482014696"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/activity/InstallActivity.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c5c43ba7eac62280c75a070b1d3918a99895565d",
+   "sha256": "ff02a17b87b912c0a9a9ba49f1e0efc8a7c4aa2e8b8f8925ce988b5be48d23c7"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/activity/MicroGInstallerActivity.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1effc2923a55b960ad9f93d0ed135142a6a92278",
+   "sha256": "59651ba00b95694ab7f367eac4a5a815866695445c45792a749a05d6cf9a9f15"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/event/BusEvent.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "7af97e751324f908dbd293c9c922c85436fb9c85",
+   "sha256": "616ff52dcdf18ba59eafc5a631d830d1d8e35469a1feae9858b7bb293ae9dcb4"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/event/EventFlow.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d92497856b91cc91242a005f945c1f4d0c7be5e9",
+   "sha256": "bf6dfb936d3344f8689d43e48b5afa0dc866d3d7951d746f8b36510383497a7d"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/helper/DownloadHelper.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "modified",
+   "blob": "8340fa2c3dbab1ef4917aa50c83826e87ba5ac4b",
+   "sha256": "dc17edddbf85a914deeec2fc9bab5f4292af1dbf8f133ad260f127c8cdcb2243",
+   "upstream_blob": "dad9024c4d9c3ef71f04dc21b868a1d57cc81c63",
+   "upstream_sha256": "f505c41e27c24458ba17c85ff3699117c8e2857062f874259060d7e01e1091aa",
+   "patch_sha256": "b845052156897a380eafb718e3aedee796ea33ba34d34130742b55f8f4ec5ce5"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/helper/UpdateHelper.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "aa8ca1c179f69d5843f1b4d7df1775f38c196669",
+   "sha256": "9a39ceb750b3caba3998fe8674ec90230372f0983452a7cfb161583607607244"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/installer/AMInstaller.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b9af5e76ef0d5b91cae5607b392101812964de06",
+   "sha256": "202104007e8ecf50cc14a2419e084215537e7e2a2061b518f1068b6e42a33b9a"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/installer/AppInstaller.kt",
+   "mode": "100644",
+   "kind": "patched",
+   "change": "modified",
+   "blob": "f5ddb63583361866cdf075d8f003333da0fffe36",
+   "sha256": "dfefd9efdd1573176b4ec3281319f9d93d6933cda70bd7388036fe329b6dcd45",
+   "upstream_blob": "7db1856015704fe046faf8051880dca43df0ff46",
+   "upstream_sha256": "a1d2dec9327f96bd49248e742a63dc2e401e8467b2920030d455f03e7435e8da",
+   "patch_sha256": "7b8e0be90fe868865f5bae8c5838ec29a4d1b8bf1c923cd0c44915f25afe0c08"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/installer/DhizukuInstaller.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "4e49146e0e5c332299aed49724b6e6ebe8754189",
+   "sha256": "49d727f94592a048dae25ffaefa1e7452c6e946261ae6fa081475d2c58ed0419"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/installer/MicroGInstaller.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "bb932da51721b4b483dd0007b750ef3b1830270f",
+   "sha256": "750c6d03a2fb3d92f845b604a6a7dcd070d33d57f6f75f9155c8cfeb969e69b8"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/installer/NativeInstaller.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "e2e931ea2ddc6f4f3e0eb6622ca9030719e92376",
+   "sha256": "1f0712fb5d474c9e3feb28598b919daa36417e60ffcaac6304c6ac6555fc7266"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/installer/RootInstaller.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "03ee470162a2e6f366af4c2ca4af5cc399c1ce4b",
+   "sha256": "6ae8d08ead965fc33364f61c8baf2dcfe667ce24b8ca8010a3125d53760363be"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/installer/ServiceInstaller.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "97d50de7bbb3d49e2bb0da6ddf1db7db26a9d8e8",
+   "sha256": "8f6a962d3b15c628e74c0e7a01135060e54ce8d3b1985437ce802cec70926a1e"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/installer/SessionInstaller.kt",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "11f67f466e430348af69237738bb0d1a11676fdf",
+   "sha256": "8c4eb456b2c97465de16b4ddbf5e31faef691fc338ba8c8080b18e3a2f95b751"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/installer/ShizukuInstaller.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c92bc9a1adaec42a6efbf9c43192f93dbe87f59a",
+   "sha256": "98c461093a4cbd1a56e906e733fc001993c7028f9d34ee639a91b582437a7938"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/installer/base/IInstaller.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "02ad76cb3fe9d18c5a796c01e456f671151265bd",
+   "sha256": "ee7317924a840257d8e263e5e2da0652cae970af6fa6315016aada27c9d83aeb"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/installer/base/InstallerBase.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a91d11d1bd178c51def7fcbd15b4ad8d39ce86fe",
+   "sha256": "a26357ba68d03d725c2ef861685b7793e212fc3944226508e9bb3d9f8d2b226e"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/AccountType.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "92c9218458806a50044f17c86282efbb71ff4091",
+   "sha256": "05745a5069af3d5df1d13b163ae948b3cf49126dccb09b1a3e86c1b367b298af"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/Algorithm.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0ca2d81bd121d3da6f8b00e38a27ca678e3fe0c2",
+   "sha256": "735470cddc25ad9414b7f224bc0687f4d16d09f6e9477169c859d9d6c2e4b363"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/Auth.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "61cf37bc9b1bdaa65d3bb9abe241abce8a4051e0",
+   "sha256": "dc0f15febe125e7d05fe15db40a9a181e9c938f633ea711bf72c035bd656ca68"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/Black.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "138fe2140ec3e18c78b2bcf33befdcafaf8de73a",
+   "sha256": "aac034cc84108b718fd660a0bba2d3217f5b69b21974e04b50bb8f94c6a5f7aa"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/BlacklistAppItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a57a1e0513140c1499ff67ca419dd9abeeca8d89",
+   "sha256": "4d6752064c56690d08b83bf86a75cd3c063d0faf8d4f644e24564d7030ea5322"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/BuildType.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "modified",
+   "blob": "ec93dfd915ade56b115930a2b67055c75290e886",
+   "sha256": "5147b29d8f45c8b58ac3525e3cab12d00fdaacd4272c0889249d4bfb63d26ddf",
+   "upstream_blob": "6573122bd547e44cf3c3913ca83f8b4c87ea490b",
+   "upstream_sha256": "c465cd02ba506039a32ca50c0f2b8b2fa1d2ffdcefe5682cf171ec0b1d964756",
+   "patch_sha256": "fcfd97397c5075e86bf3a92c64fe2c0360bd41e4981b5ef732ed13325460f0dd"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/DownloadInfo.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "565529464460f55f5c2bc19a4f8c538b039a52d2",
+   "sha256": "300ea12cee1e42cb2a026d7424e4fcb3d1bfea491442fcf6249204f8abce7b0e"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/DownloadSortBy.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "e27698d937d992bb12180b0045f5de6fcec92e83",
+   "sha256": "98870635079c674413a8339ada8c208ae1ad525e053d9b5486cf939ce81d1895"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/DownloadStatus.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c9d67814217ff49805ca36b256b10c4ac6a55b14",
+   "sha256": "d942c650d8378c9c95c89952b843ff9c182b5f67f50c195cb19fd2e0f8c8e714"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/Exodus.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "5aecb89946c8db84c1039f6daa756d8783a898b9",
+   "sha256": "2a0b6b76957aa85ca161c2bf1b14239bbe13597abc3fb71ecebdb9bfe719a3d5"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/ExternalItem.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "07259e950a129fd921d2ca63cbd4c821812ff2fc",
+   "sha256": "7c00ad25ae9c64d1f18cdd51ad28f2d43c44936e34a153edf1cd7689c4c4c5db"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/InstallStatus.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "2b4bddfe622492eb69080a2188a05e16ff1207ee",
+   "sha256": "c4308d3d0df9192f7f217b8c6c021b951d1069f74e819a6415a3568340805716"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/Installer.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "21d6977f0de94b878e565a1ec594d6afa9dfdd29",
+   "sha256": "f46fb3eeb04872f3c4fe26489a2d2f700e470267aa563661e4afaa43b1922cf7"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/InstallerInfo.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "36a44cd19ca2273a1d7da3190fa95dc4a119b4fa",
+   "sha256": "83b3024544ef517915d2340c073a4a8e2863730b8c65284ceebe3a20e842c638"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/Link.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b2ce9ec9937b40c271c5710ee0fddb87935a2f88",
+   "sha256": "ec13e8b700306b3eb3cbb645f3d39505a463283fb694ae0574d68bbc7d475385"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/NetworkStatus.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "dec1be9c9565b7e2ebc0ed11e57740d96d18d45a",
+   "sha256": "000e350ace811626d6000650cec26a193e43c6273223fab29be12d85c92e1de1"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/NotificationEntry.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "cf66f92a67e77578879272c6dd3a3c60b47b078c",
+   "sha256": "95d1461a42e9c3a717d4e7c116ad5f9ce257e239ba22016bdb07e7f76e784c87"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/Permission.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "ec51678cf49592c3dffefa78d9f6c15f03e9f502",
+   "sha256": "c3c3b713d4739c224991cd6788ac252d12387c8adbf3acfdfa4c06b8627d3e7d"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/PermissionType.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "2af8ed4dd7447bceccbd7b823c52d92b9993091e",
+   "sha256": "3529062b529e5072717c1cc96905fda2ddcc234d4897ebd7762b0803f08a38e6"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/Plexus.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6398f0fea827e7d5f7560b8a2917deb1ed119e1e",
+   "sha256": "83eccad62da550757ff4ef8987991955ec5c45da5ac0303517e1f566c0816d02"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/ProxyInfo.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1784658342c2548c068e2db06c76d05dc85efc48",
+   "sha256": "834d5739e7f2fd1d09679f96478c64316f0bf9e3e9ac565df2e8ed7827987570"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/SearchFilter.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "ac1b144e71305bf55b09e055253a44cdfc632905",
+   "sha256": "e5a0ffcdea7973ee9dd94b808227d5759af9dbeda9bb0c60c9ea6f2212c8d8bb"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/SelfUpdate.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "9c9401b808940c870961c85ba795b2252117fccb",
+   "sha256": "e2a570881964cfab5b6fd01d7619ec283a10d0dcd7368cdc7235cccdd05275dc"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/SessionInfo.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "cd29dd3c72a2a59a6caa5e91314625f66c332439",
+   "sha256": "a7f97577c607ac315541c6ba5ff7917aef1514582fe924254105a469d0fab111"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/State.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "cc477cfdd67550f62e9de391a2bc76d1a9c4ea55",
+   "sha256": "73278c81631fecb48677ee026ad3acb5aa818462debecc09db483e2e788ecfa9"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/StorageRequirement.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1f09e1f64239829bf762ba925b9a089c3090a09e",
+   "sha256": "52e6e92aa6f678af8591ea4b11f2641c2a6d33eab96c783578abc9b62877735c"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/model/UpdateMode.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "743198e82865b50d8462026d0d58f7afcbbd4642",
+   "sha256": "f5065fade746319a0b95a3c0b5163a8752ba58daba9d4c4b4775e625a61698d4"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/network/OkHttpClientModule.kt",
+   "mode": "100644",
+   "kind": "patched",
+   "change": "modified",
+   "blob": "432417e712c546f2e8d447796fa114979d75f503",
+   "sha256": "19c9329f8403bdf063c7a670547fbb35e5e5868e1fef532d92fe1b5131f7572c",
+   "upstream_blob": "1b8986ddf6007454fa8c7433e74db042086434f8",
+   "upstream_sha256": "27ef0da81671ab21cf5df814d9b349b673c0960f5befae32a304bcb541acd5f5",
+   "patch_sha256": "3f5eace747962d89b1f447c5ca9e0d779270e94f754f404e51ec270bbe2c6475"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/paging/GenericPagingSource.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "7f89398640dc1d0b0adbfdafb00b36d52bfe27c6",
+   "sha256": "26add12e90893c2921630affb77bafb2337cc67e6988133ac76367f4a5068edc"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/providers/AccountProvider.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1cb3b04e0ae6b1c8ed07d4dc44ae565ed74d6dff",
+   "sha256": "990c2d2f5c03f6a1b19bc53ffdc06c5d6a2167bc03309d985f359fdb3200923d"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/providers/AuroraAuthSessionSource.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0393c1e024da4fbbb9bfd5d4542083057a89848b",
+   "sha256": "24bd376d3bd91bf107b02fa0448e7b7c961eabb06ecc822651d4835951ac1189"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/providers/AuthProvider.kt",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "3c273a52a3cb8e193656bb24f47d668f3217504b",
+   "sha256": "8085065d19fdd4a1a939a001cc7f30680ca99568b94a9e0abc74f256e868b034"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/providers/BlacklistProvider.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "518e91346c208166b9fd1e4b99ac0553d5c6a3e4",
+   "sha256": "174155ea6ee6c9e0f5e9fcd574a73dd224c42e11e68c728e8ae7ee5e53ff98e3"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/providers/GoogleAccountTokenProvider.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "bb4f3d4c3a4373210ca5e2c0b87155126148b141",
+   "sha256": "a2f22f2e4afc6c814ffc46691cdc630aaa2039f9194c51b67d1c2702b48f4525"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/providers/NetworkProvider.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1d98ecac7dac69ec6486f468429512739a1bc709",
+   "sha256": "8a7119d20a5e58c1a757081f94b3c08550f0472f6a6a66d5b0c17b598de7794e"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/providers/PermissionProvider.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6104873354a1b1d9a1d0e453574aeea1f8cd0462",
+   "sha256": "b813f716312c7aadd677548ebe2fe5a160e18cf3ad22ab35df2a12e72d6050e9"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/providers/SpoofDeviceProvider.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "4e5c42460f68aa7324fe76a961fdbb039dce1f8b",
+   "sha256": "0d583865565c81aa0ec3fe5f9f3b5a23d44d9330ce2e72b0c8c2c8889c417367"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/providers/SpoofProvider.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "684f843326a0ba1c9ba27df368675500e5502407",
+   "sha256": "32719b44f459a3cd708a0fa740c62e5efa8331c63dbe1b69ce41ba67bdcee1c3"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/receiver/BaseInstallerStatusReceiver.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "e38228880a719c77927d6bc3e4fa62ccbf68a855",
+   "sha256": "4908551ddae2d9a5b1353d78bf7c5ab4daf94bf5fbaef3f965f497aea70216bd"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/receiver/DeviceOwnerReceiver.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1a3765fc57862d3faae93c244fa832aefa1fd260",
+   "sha256": "c1a24700fde2de8d8699e52ac6e4a4a6f81c0b9f0560e7eb8b78940bc9d5a771"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/receiver/DownloadCancelReceiver.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "8534f669edc3cd9ef8e7182d04a1981ac6ffbddc",
+   "sha256": "7e971e8cf553e5d93f31c461c1ebc2971b14cb08d03c26df9030ad0e14d7483a"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/receiver/DownloadRetryReceiver.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "15a0759c44cd63fc1e569aab842210a91e7911ef",
+   "sha256": "e2fb106ade1fc876417ecef2393eb2a8350440332f1e8f3e15a031296c278b00"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/receiver/MigrationReceiver.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "modified",
+   "blob": "5d21b30937ab035f8d08d98d40cec9e4eb0a621c",
+   "sha256": "af5de5f111c61aad61e5221d3bb12279d28f876b0611df9c5967a4bb53c59ea4",
+   "upstream_blob": "ff5ae0c4b85f637ae7164ccdc508f6514e8c377e",
+   "upstream_sha256": "c188a70af8f61903e625cb2ee83b7fc9d00d7f47f0fb3f2c9c60bb83b599869e",
+   "patch_sha256": "d760860e563c31c117ac77a30e15ea953f40c1ecbd705d57cac81729366869d9"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/receiver/NetworkBroadcastReceiver.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "041c0ef2b221a02bb529b7adc08d4209aaaf13eb",
+   "sha256": "19b4a39c8d44c83959bf610bf8d46d90b0877197a019cc30f42e6d540351353f"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/receiver/PackageManagerReceiver.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "e377fd84e2e9ef056e239ea1e2907f907997a80d",
+   "sha256": "10e63be976e87067ea18f2cf3c838b36e5f016fb4bb513309727de38532b1c9e"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/receiver/UnarchivePackageReceiver.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "39fb775e21e69c0942d369aaa4680bdb31428d1d",
+   "sha256": "341d3ac027bfe86f840f1cdb3a27b853e3fa0f6b4de49ebfaecf13da2aa331f3"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/AppFileParceler.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "477bd9d4c61e674d9317051b0641861fd51ae72c",
+   "sha256": "0e1fbec2278d0445f25b38e8eb469e9e1de01ee0ee0a73b05744ae992d5c2c74"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/AuroraDatabase.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "f014bd5ac7e83b6a4f3df9379bc063c5b9e61902",
+   "sha256": "c2ce673a298a5a852dac56d7de65460dc275276468714230bc2118cd1481e18b"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/MigrationHelper.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "9dea8611d828425ceb5162de7c904be7ece14f5d",
+   "sha256": "079fb017fd2ecb4f0846871abb280f4c4ee17eb8b816aba835f7da355b617e7e"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/RoomModule.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "modified",
+   "blob": "04c0e46d7be6307dd318318e81efb73230af22fa",
+   "sha256": "168b21813eee3460ae7730b4d8c5f1810a94a88ff052ec76e3d8eed6103d0326",
+   "upstream_blob": "961782f7c093eb1052a6e9072c56a63c55ba2752",
+   "upstream_sha256": "08bef914dc0ffd7e615da3d0f3b9d59c47e4a491df844b202d90a4bb81caf545",
+   "patch_sha256": "28d3cec75a66a144904aceadc62918d191341e4f838adcbc98441de7f786d426"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/account/Account.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "984899bca8b9b937156939c8fc2b4800c0868ee6",
+   "sha256": "2e7555f72c747a875185aedca2ed1a2e5926f01c88f43a7ddea48b7df016604a"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/account/AccountConverter.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "fb3b2501975c3f5a7b39c6efdbb5997d1f7d6cf2",
+   "sha256": "716d88638143a32836309268637d52ad5e0f09bc0ff1bc638ba6c69608f7d4a9"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/account/AccountDao.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "ab9ab841f514b97fb179854921198ed2b945381a",
+   "sha256": "83c9a0217be623247380619bcc534d34d2717061ed3ed53b26cc1a67cf1ed9b5"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/account/AppAccountBinding.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3d03c0d42e5f7e2888fe160433e04c8183e89c3f",
+   "sha256": "0b25c15c3c92ad69acee1c327c28e80bd4608ce0da8fd1eccee09047b8a2794f"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/account/AppAccountBindingDao.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d9ee5ff84a4900e0fb4e90847eec551a77b22bbf",
+   "sha256": "924d310614fad799f14e1b23b52a0cf7048332375b46465b4e638e949baf3086"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/download/Download.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c392eb632266b355376f8ed08ead68c275b066de",
+   "sha256": "991e00dde60e69a2c9ba11d3ce96e0c0ba2e61c1cf01339679000546cd2179f2"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/download/DownloadConverter.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "8fb28fbff09d8c38bbdcfbf9c56286b6803ca9b0",
+   "sha256": "4baab549b9fd24ad5a178841b7dda46b8883a784acc57ebd2b1ec32f81ab107a"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/download/DownloadDao.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "477d77b68e3db7963549170d3eba90e1cd5dcb68",
+   "sha256": "cc212c28666802e1a2f904cf9fb08b0455a481b00697dfb360fce35611fdfa32"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/download/SharedLib.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "dacbcc162f29a4a8438d072c092d8d8e140ccc87",
+   "sha256": "9ecee0e06565eae1c0e142d8a6651ac3eec072c18b445a0e0f8ceb0a5c27c796"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/favourite/Favourite.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "ec23d50d92006d665ae740d12e3d189c37ab8d97",
+   "sha256": "5f6be1c5a7e4b8fa9ed0d6e8d93951ea7c8ef1939298fd72d5407c9ea5f7a44e"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/favourite/FavouriteDao.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b21706ef8e520dabc17763510e69eded7fe06959",
+   "sha256": "c3d58c763144ec78a762d5cfa846bf645a12d48ad6de1e8ba3a9f5c0c4097734"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/favourite/ImportExport.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "e461065696892787a1f01a163cc3d3e0fccfcb34",
+   "sha256": "1e568ab213a461b8c1d52a68ea850c02501492a3c5f445effb183fa13688a251"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/notification/AppNotification.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3cfd2f4814b28be78458153e724638208225df68",
+   "sha256": "72aa548ecf7549d48764c41ff7ec1db8373e90cdb960ca011a12d63a9e78ae56"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/notification/NotificationDao.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b5613c097f93d899d5e105faa1631999889eb0db",
+   "sha256": "489b03dea58c190d898d68385e311f279f0455cb95573ca71c8b9aa9af6d4033"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/review/LocalReview.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1e976dff0925b884cde1ea582eca0f4a688dfca3",
+   "sha256": "c7d6ee34d63a2adff1d6f97e34ad8c0fd94f487e9c7a5ac5f3f15545744c82f8"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/review/ReviewDao.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "666c109ebe08224f769b791926bb71454ba9e724",
+   "sha256": "7075519fd90189378cc56ee52d33484cdfbe74ad083cbe17cc43a363da71d16a"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/suite/ExternalApk.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "468aa772331617a160656f9a4b3b1a2004b432e8",
+   "sha256": "c4186c4080329cd91fa51d23c5d21358b0b7593a85dff4a2ea5ea511a4843f2b"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/update/IgnoredUpdate.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "35a5194f90d4af0bc3dfaff23b8a28dc731657ee",
+   "sha256": "4c5c0556accf528841c29d1aca81a22413ef6a13336add025bceba44605239a5"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/update/IgnoredUpdateDao.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "765a2c1b4297ac5850aa0491afddd132421f13ed",
+   "sha256": "ac2fdbc2310b47d8df0ebb876173651e94481793347b4159531016dd1a8c8a11"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/update/Update.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a002aefedd2dbeee05d9e5e2a5edb830ffc05982",
+   "sha256": "2222f5ffcf641b86d9e624f1c39f6e066fd434767898341f7bb8294097bb576b"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/room/update/UpdateDao.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "06e5776e9808029b34aaa0087fd3f146aa3cd998",
+   "sha256": "fcc4e44b8ddcc877f65fc69ed05a5a2ab9efbdd12f94462426bc0680ce1b0a9f"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/work/AuthWorker.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "f93b8a1ed7770ef4aa5354173f492099342e82f1",
+   "sha256": "3746230b4b172a4d9ace5bbf31e67c8431ea1075581e80162d2dc33e3a7fd001"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/work/CacheWorker.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1129210180783b70a72da8b6dc2a61c720aa80bb",
+   "sha256": "fd27375a6df947675232a5cfdcfdc7a1330ce662d373bfa408044f89bbcd2f88"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/work/DownloadWorker.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "modified",
+   "blob": "15070d46b342d6d649f99b32011658006740c3d7",
+   "sha256": "644282c014cab43982a47607865c44e9d5a84da7dae357724dbacd960823b215",
+   "upstream_blob": "6bbb80e90fedcd640fd8a579dce42d155746930b",
+   "upstream_sha256": "140181cf5fb1061c819b01617bf136f73e6ff14456e9d646f1472d10d51e5753",
+   "patch_sha256": "6ada4636371b9031a32dfab23f6c57a374b2ba844f8d4fd747c81ba6bf8c0293"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/work/ExportWorker.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a08e1a1517ed889a82fdcaef614047ed22ac2ef4",
+   "sha256": "0f99b0d0566ec632db54300e58a704f236c5788870d110343886a1790123a59f"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/data/work/UpdateWorker.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "modified",
+   "blob": "4c1c506aeef3089ff553fb062da9b130525ebb99",
+   "sha256": "545130b621098cf430df55e11ddbacc7db2e77302064a9a18baf56411f5c3818",
+   "upstream_blob": "ade4f4de071c36ba864903a82447f587ff67c9ef",
+   "upstream_sha256": "05176af6e7f611cea606234ba970347b5288591dbe7ee4f9ab28c9e700a0a500",
+   "patch_sha256": "5a1a6a3f409708e0ff64c0cc75c1431a1c8d3d85a7a3ee19697cf52e9416d169",
+   "note": "One comment line was shortened for publication. No code was changed by that edit"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/elsy/ElsyApps.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "4e15dd6b6aff30f0f28aa2d69a9d7053729ccf55",
+   "sha256": "f910402faf4001d7de5b3710d6ffce44c81a9d9281ebf25d18dae60380009e1c"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/elsy/ElsyAppsProvider.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "596664e7aecb3415be1068d0067ade6ac7bb36f7",
+   "sha256": "dbdfd46493db11a259bf4165349db180cde47343b72988633b7cba23c0b29cd0"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/elsy/ElsyDefaults.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "5c27705a4d53ceadaf836f7bd9a8699235673118",
+   "sha256": "5c9c1a1e5710ef38bfe25040ec522e6cb778d11df829012b196f3ac56af63b65"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/elsy/ElsyRemovedReceiver.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "a0e83236a971d22a4607a138e8664fcad6745c2f",
+   "sha256": "2a3ab0d1be9d9e6e4ffb9a785f958f3ee3498d4e72a881226f7fdc6712acb4d0"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/elsy/ElsyState.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "6398fa7a70040657eed5a27ffade760be3b86a62",
+   "sha256": "5ecfac28e8c366850dedf68cf65dbc0e1bcbb942f1a744803d080d54ef0a594d"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/elsy/ElsyStore.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "9fd81b9e3e4b643c03281c3fd3f9f9e7f5240ce2",
+   "sha256": "030dbf424652d035a0261a249b4e10c7ccacacca9ad0562d9a6b96fdd046371b"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/elsy/ElsyUpdate.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "ee3b3d70586175cd59d2d4e5928198396e6b068c",
+   "sha256": "2d7706f8375496abd850010a3afbd757e352af452f9c7118195d66e04e490f44"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/elsy/ElsyWorker.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "e1637ac570122fec26da5d697c3a4fbff24c8849",
+   "sha256": "3b7fd694d0859e77a28c317a5fbb7e12061d89cef525d4792708ec05069a2087"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/module/CommonModule.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "5d6ddba78aa8171d200e27910126f7a3da400f3d",
+   "sha256": "c48ce32ae9536c575610a4d3aa72041c4b752998a87579cfacc5b61a651513e2"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/module/NoAuth.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3ba98822844c5e7debc7ef0092638a245cfd6da0",
+   "sha256": "be020eb1d387b30386a2c3466d7301ad12cdfb7e610458c57ca938bc11402ea1"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/module/PlayClientModule.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "14df65480628cc5b784f39c6b76b6121a5a937ed",
+   "sha256": "8bdfce84b40b6b45244e9f8cdddfb0f03690fe025d1d4c717a11e58d54f0cbb8"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/util/AC2DMTask.kt",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "c095a5a3ce7c40fcc5f5f49cc284c937017d64d6",
+   "sha256": "51f8c53cb853d4fa9d2ce8c5ea9bd7d47b5c7e571f5a7df9d8b0a02b57780925"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/util/AC2DMUtil.java",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3f81050f55c7c28642c3d83ac6856e7a5d9d1036",
+   "sha256": "9cc77c63492c5cc3eada04734cd321693874a659f42bf68355aff53b7377118a"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/util/AppLockAuthenticator.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "4901db64a17fb30431080f90bf99af01b47c2fd9",
+   "sha256": "2466833ac888ae2b277d01265da79de22afc90486613b30f443af94ce87a40eb"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/util/BsPatch.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3026ac5c7fd23bb071d55d39ba0132bfdeb73837",
+   "sha256": "48b1f215242d592a82ebc5955a1a9ca8a991efe5de0876ebbf92947ae06d74b2"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/util/CertUtil.kt",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "2f8e4cf231d7a802396d4968f778edb82ecce297",
+   "sha256": null
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/util/CommonUtil.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "4c9b8a64472391a03b3bd06bd914356b0b0090db",
+   "sha256": "41a501e63ee9bfb6e4fadc91405b208962f3a59c727dfb13f7282e9e75a8fa91"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/util/FrostingVerifier.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a3779d3e45b0dd122bb620fba5d1704586b1d8b6",
+   "sha256": "ae8a2d9e2c456432ad8d42c5e282edeb7c6a17acb09c69e75791c4f8b23ac4c6"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/util/IFlavouredUtil.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "7f592501d7f5b7801c2dc826f596566d9ec6c95d",
+   "sha256": "b455537779b97f1da816c812c0933cc7eb7fe576515115998c670924151acf1e"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/util/NotificationUtil.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "modified",
+   "blob": "cb3948c25e03a21c848ad3236d7f38d1f010175c",
+   "sha256": "29da363604b1511ea9e0cd5f131811e108ea23cb608b17091e7d9d45d7c07705",
+   "upstream_blob": "f149ed37b9b9fab3bd4b68bc1d195893cd5c2d0a",
+   "upstream_sha256": "68a68948632f1fd259d10b347c26e46b2622e704f19ee7ab337137c3dbb3fbee",
+   "patch_sha256": "0a3f78c548ea7781203a2fa056a7ea5aee4ec31a23ccb69d1636aaf6f81bcb6e"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/util/PackageUtil.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "modified",
+   "blob": "1ae86a04031253fafee9ac30a78390afddb15d59",
+   "sha256": "6eba52c5194cf28dce85c7aa2559b669306a68ce96e951992296dbdab8d6a159",
+   "upstream_blob": "b375ac57a656d7fe763cc5c3ceef0585c574ab88",
+   "upstream_sha256": "0a97f97b5095711b076de4e10ec3cd14f4fcc73c08cfe9c85bf82c4a9cc80549",
+   "patch_sha256": "a08f36ab5f85953dce7eec888ac1ffad18becc4b709038374f3d146ece888daf"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/util/PathUtil.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "624e68221abf7c291e4839c8c251c83367c95e28",
+   "sha256": "9f774c1a07347480130b4b0c617233fd1007f112d9c67eb90e610fb960ff6e4f"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/util/Preferences.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "4c2fd678cc7225a0e6c4096e7b87c36fa74965a7",
+   "sha256": "4321fbb1311b7a8691f022605aadaa27a9c8dfaa5b54d44efe813f60618875cf"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/util/RestartUtil.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d24c1fdaad87df40e53f2affe33694e491b3a301",
+   "sha256": "b797d271b07efb1ec28357fc07c2cbf4a1163d8e8812b561da65be61d3882d30"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/util/ShortcutManagerUtil.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6630c46ab9663a170c760dc225914a0ede3fd7b5",
+   "sha256": "1b6e34d6bb6bc134d7440cb37688dd1aa44b13c5c06211ef8d208e549c847583"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/util/StorageUtil.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "00d6fe632a45b4ab76b93ccc7a7422e68ec4f657",
+   "sha256": "5ab258ae50f599ad50fac0dde83ecb320541e02ca7784d88906f00136d62a2c5"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/accounts/AccountsViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a54864c8cc1c0cfed90eccca7b649835360b9e8f",
+   "sha256": "3ba0513d0948e975ededaa8e05e0595ffc7f8bf6ef0a72f3ca5bfa9a9b53fbeb"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/all/FavouriteViewModel.kt",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "3c7d95afb28bddd3fc0b63d29162dda0ccc7c570",
+   "sha256": "74a8c4e23ab0f2206a07c424520526e4d8cdbf7f15eff8a9720c0e738e14622a"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/all/InstalledViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "75ca3356a4a2e033fc414078e45a60d8280a13e1",
+   "sha256": "aded99dc031b7eea672130c31d79d7389021c8888d738177e347dd7d2ff4b690"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/all/UpdatesViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "e38f8f7ce24ae3d1d8756ad0ffa77373c9e271b9",
+   "sha256": "1170f4d107de7f822f919090206501f0a1a00277d9ef771a1e9be7e82917f0f7"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/apps/AppsContainerViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3647cf9d81763550a7e2e51e532e10b50323c849",
+   "sha256": "353e3f6367a379c3cb9a98ebdd59d303e69529d63a68ddc438300327a9db35b0"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/auth/AuthViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c909fa62637403d4b4aef31998f085fee1a6753d",
+   "sha256": "47e18da0a0451888c65083235f8fd868557266893503189ba72fc515d496011a"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/blacklist/BlacklistViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "91bae2e017b5b22061486ae5d637e714bdf6bc17",
+   "sha256": "bf7637a8e1e3e435a77b6d9860282316e582352e4bc317eab1d57e4ddc1025be"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/browse/ExpandedStreamBrowseViewModel.kt",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "50afc406415fe2bda60dd1b7db295efbdc6c17cc",
+   "sha256": "ba08acbc53f2cc361e0a9af7a159162fbd1df2fec66b6dfcb1aa2a0641c5a207"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/browse/StreamBrowseViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d2a5565ec553458f82ca745d7b7e171256604782",
+   "sha256": "620699c681f67a8ca812c56702792ab09e83ed278ced25a38ae7d6385b850109"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/category/CategoryViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b0fb46eeff22f23d3682f9f824a1797ca535c67a",
+   "sha256": "5fe4eb4a8c3c6148609e47e54c9d9a6c59751da59d5fbfe0ad94b92cfc3bb7dd"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/commons/MoreViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "38633aa5e38828299d6dfdf73b8a611bfaeb8a98",
+   "sha256": "699993004ef2a8bed121046f59ebc0554a5ceb7d084e16be1f16b94a867dd524"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/commons/PermissionRationaleViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c9f8715490f05b4457c9158e498f630143eebb4d",
+   "sha256": "c477673fd4c808af16a8bbb8bdc8a6d5ff3b69603268a1512cddd8989bede5ff"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/details/AppDetailsViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "315026e370f232bc8fd71cf636776942b39e7fde",
+   "sha256": "4320641a4e15d941e4d866c723f11bba48405932d054883b08d40cfd0252353f"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/details/DevProfileViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "f064e55f1231d3a5a3e14938a664ca8c7996290f",
+   "sha256": "47ab00276c24e5256f568cdedbb5b5d6c0a707b495a8337f17de416b4e992480"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/details/MoreViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "9d12758a0fe4b9646a58202934a590c7ad99e836",
+   "sha256": "cbe149bf9253b2631d4a31772e55daf860ed895f34114b888cd8accdc4cccd0b"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/details/PermissionViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1a16ddd18579dbce8c2e79a8e0b4cc1bf8ad3204",
+   "sha256": "61c70c36aea40ab5ef7b8306e50345088613b5517cf02fa3dbda148674ffcac6"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/details/ReviewViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3425e247c8ea4b64cd3d60c10e6f906b96a6ec20",
+   "sha256": "1dd8fe46b630f345c85646eeefdcf5fe13d6a03144c48b35c01ab3bd9c3ce084"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/dispenser/DispenserViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "98fa057ff192e411277d9a21beb729734da8e445",
+   "sha256": "769b92a872dd1cb06172d0b7c2ff49ce70cdfd37d06fdf11f517d67b1ec1dc4e"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/downloads/DownloadsViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "5805bcf000639b274206e2bd703221e392aab20e",
+   "sha256": "9bc4c42f3e83132a4b12792f35fbbeeafb4279dcec6460d53c265e9745109484"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/games/GamesContainerViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0c3c69790bfb1ee57c08a75484f124d095889b75",
+   "sha256": "245d226db3d2b7cf6f27077ebbb8a8b923e4a2e3ed1c5b031217eeb570178730"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/homestream/StreamViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3124f3fab16f84e1b24eb0190425b3fc9b65bf66",
+   "sha256": "2e964a0d39bcebeb04e4801737e3ca7c67d6fa0294dd70933a9305779d56c019"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/notifications/NotificationsViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "9b5a0c2bfb655729f1745230c16114bf87441049",
+   "sha256": "2f15095e75da93393cb97d9d1fae2c5076fe9e9a9ac12694cb09c0d47f384920"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/onboarding/MicroGViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0357bbecba35c09a6ba189a8249613c29b2cb7da",
+   "sha256": "c61d36acdd978ba6a12512ac285417ac9ab9ba7c4603e79ec6b4f167d674a2b0"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/onboarding/OnboardingViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "e672854a16b50ac710b82ee3aff0625ee9e7248c",
+   "sha256": "81f9e748610432666beafee77ba19f1b014a6b9af10f0ad321b16b8e5e495255"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/preferences/InstallerViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a7e143282b04fba13107e5eba95c7342c08eb7e0",
+   "sha256": "be215f13149502853d451b2a62d75e915ace87369d6dffd4632bbe6ab56e0446"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/preferences/LanguageViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1d949b768bd2bf1e9a4739a5a91d3b5f3f16dd1c",
+   "sha256": "01f05b6d6c7cffcd1ef1187b14204fe764dc66e105c89ec5530c4afbe4f11211"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/preferences/ProxyURLViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "f63dc3c2e2852350c41e7efe515b4a285442b0eb",
+   "sha256": "aa5814525da8f47ec9e653498e8d5b3c1f47d9c9fd479e7a7d6a1c1a7e762e6d"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/preferences/UpdatesRestrictionsViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "dd522204da3e9556b9780b512a954e55efca2d21",
+   "sha256": "35cfcd06cb1a28c779e028097336adc309cb5022a33cda323b047e21f0a19faf"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/search/SearchViewModel.kt",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "1054c1b840bdd288e68b5736ea55ecc44a48ad9d",
+   "sha256": "3b11a0402f869830f8875de1f21cb9313ab9327fb09cc73c590c7991ebe9b2a7"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/sheets/AppUpdateViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "e1295c62df1abbd537e78fa525c99599d52038a2",
+   "sha256": "7eafa4161cf4038719a197ef51055b764763c34745d53f59534fe72528f90bd8"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/spoof/SpoofViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "cef815b23be7ed720d478b70ba7da612a51912e1",
+   "sha256": "b77d8628d7bd5b22d2abfd0a0874b8a96af6f23cea1096501ab37250bbd48bf1"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/subcategory/CategoryStreamViewModel.kt",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "c61a1b7c46f2044ef79dba713e878e5e56e9d62a",
+   "sha256": "d20e3442106e8f8095d43f0dc4ccaedeb4895da64dc15e61f391f3e207740a58"
+  },
+  {
+   "path": "app/src/main/java/com/aurora/store/viewmodel/topchart/TopChartViewModel.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "05db65a7c93cf428b64a322637afd9cd51637968",
+   "sha256": "251fad2d0bbe13050730ba2a94e16a85204daaa1da2e2abfe63f16d2b30011f7"
+  },
+  {
+   "path": "app/src/main/res/drawable-hdpi/ic_install.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "92b53b774b08e3c10554322127aae070e208715e",
+   "sha256": "6f4ab524d04f4515144caf25033f3b371a97a98aafd8700b63957d93e6925e91"
+  },
+  {
+   "path": "app/src/main/res/drawable-mdpi/ic_install.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3de1cc0b2538144c7710742d8c0d92d538ce1151",
+   "sha256": "af979987e127d9589f23967818843cf7e94a1142e25821a7e1693a61962fd116"
+  },
+  {
+   "path": "app/src/main/res/drawable-v24/ic_launcher_foreground.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b8bd3006390d8c9a9f1031ecee232c412fda9912",
+   "sha256": "5695b11e767b2400fb67345ff90e088d313fe1a8729a40fbafde5ebe6140dff9"
+  },
+  {
+   "path": "app/src/main/res/drawable-xhdpi/ic_install.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "372ec5a0f6a26dac5b692605f611f8f4811889a6",
+   "sha256": "3baa08b20bb8d52c9fccbf34d24d3e7fc9d0c4499fc6faa8ecfc7a537ab3566c"
+  },
+  {
+   "path": "app/src/main/res/drawable-xxhdpi/ic_install.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "305796425cb0e0bcb9463489bb7610bd7b2019d4",
+   "sha256": "05026392e1bd2da51c6abce2da1997b89eece35975f14d0c4905f7299964f367"
+  },
+  {
+   "path": "app/src/main/res/drawable/bg_placeholder.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "ff0b2bd7978ac5ea15c5592b15061b7307dbf92d",
+   "sha256": "26b3c86e78fabe2eb9526cc975c74b4eab3dc6f904044adf601ac40090ec5a91"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_about.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "541a61072da3afb5741dc948fb7434a341b16a32",
+   "sha256": "c5b346570aa3f231245cbe081b9d43b0e56f91a50559226fa6af821f9ec7c150"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_account.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "60d674bbe127ddd8ae7a32153fc3fdfb11de2731",
+   "sha256": "ac85db00073d80782dee3374bf7369babb2ddeab4e2af3f6fd2399d8eb946258"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_account_manager.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3332487463742222a11a08eef3debde0c94113da",
+   "sha256": "0e4709ea7f68ca29c73827c8ffa578ff4adc5f0c71307e60a42e6764875f3ced"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_add.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "31d917bde4bfe8ad2687b9050c6bd904a953c9ca",
+   "sha256": "cebb960031cb934f19485fde5503df56d4e434a4b66bfa6756444c92da3b6a95"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_android.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "465a00825be9c2aecf84a90563e714f8bf649f17",
+   "sha256": "3f1c5fe9636cc9be448fd81e537e83eb311c1c7ce1cfba0ca27d5998df11f832"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_anonymous.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "aba8b8f2f39a3f87530753e9ba125814fdd8679e",
+   "sha256": "e556761c0365ba20174d05d956b3af6074f20528da1780626596a3fda79229bb"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_apk_install.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c7df7eaf4fc75e03a37021ebf55c19f934234a3e",
+   "sha256": "8f8ce45c534994062864ed03daa34d7db34e588ff8b0fd234d7af07db976ba3f"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_apps.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "74f7054d86cc5191672f9ee249156d08196e6502",
+   "sha256": "aa07430ab2ba5d99fd65446ceb2e5ff0a9ad1cbe7777eb461f0f18a921dba14e"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_apps_outage.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "fdf6faed11543e7239c381ce4df0b2455314879d",
+   "sha256": "eb44dc287c6c2c9447e7f00da7e7962e1edc1b5d8b0ba97c5a7455e23d76054d"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_arrow_back.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3fb685b4330f978a69000edafbc3fb088c371e84",
+   "sha256": "bcf2431ce344bc358f50ab3a84a3760d936dc183776e5d111bef134e4a5f8d5f"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_arrow_down.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "482aacc5cbd210f29e27d1bba97181a834593898",
+   "sha256": "4b21d310e0f4d957023cb917c38dfdf3f6696d3df75c0b8acdd3e5670403cba4"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_arrow_drop_down.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "94fa9a6e3788ace73f6cf3eaa423c3728a19add5",
+   "sha256": "31a59d4da400a3f8e162abcd12c5243662e1c801d5e78b29257515d086fa3114"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_arrow_forward.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "2561b7ba0a32df3c33aa93a21f54537ddf35142f",
+   "sha256": "cc955dee28c9f1fccf0a50d3f404072e4d98a80af45af9de8e7b4e1b642af73a"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_arrow_right.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "24feff5b2559ba05f0b67d8ba453464fe034174e",
+   "sha256": "5d8c32d2e065438a7393c23dd9cf8cd889ea6de40b627db17e9437ca47c0e7d1"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_aurora.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "modified",
+   "blob": "d55fe67a8b160b84f68876f29e882cb325f01d12",
+   "sha256": "74d5973338fccc10fd123b9970637d7efa208afe1fc4801f61cb6fe69a920793",
+   "upstream_blob": "039de9b09f85b54d37f89017e8ec6203177fdf8c",
+   "upstream_sha256": "aa7f63b26432af7c906ccfd81eb6d8cfe3b1931e67cc1a42d182edc7e2d3bb9d",
+   "patch_sha256": "352bbf47ee617ff98c200f8f521faf32a038d969a1705cc2fc32d9ecee1065c9"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_bhim.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "08fd2347487dd60969b409e52a0936c358cb98c4",
+   "sha256": "18b9f3c8ae9f51b42ca165716159e494a66b502866d790eb9d81ef5f3dd24e06"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_bitcoin_bch.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1be3dee4ce23f02a5f338bee44703faeeb41831e",
+   "sha256": "5918636152756262a67186be3b82a3c59bd9c28394e01efaee9094dec998fcb8"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_bitcoin_btc.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d58784c881b7b31a97e0fbcd84cc34086149b955",
+   "sha256": "0f8c61c6bf58bfabe7eb718d0ce970fc5833113b4411a4bc415b73fc7be5a7b3"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_blacklist.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "7371c3ee34e33107fdb592dc29383897f9ef3e38",
+   "sha256": "a9b85adb66dfb498472e4df1eb969d86ed3b017c3ea9732aa3be4f4c36717342"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_campaign.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a6dc691f9fc13d94d37c268c6154f7ef8ab6dcdd",
+   "sha256": "6e2ec7b503f55c1449b051301302269ef380a2cf7b918102a9d347c8b3995205"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_cancel.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "addffdc2de60865623ac004ed1fa8f2390f2d6d5",
+   "sha256": "e509dd89c63b298158c773498bad4542f8dfb626b186a27553826a0b7206abea"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_check.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "8e99fda2e21558c563f05d43593bc2bf9dc91ce2",
+   "sha256": "764389f44bdaa21963a0793cc471cdd6e0d63f1981fb75ebe5e8a704f95cc6f6"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_cloud_upload.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c764a30d6ad2f4122d63651c7286066fd1bdd415",
+   "sha256": "9b2f7fc1d0507b5dbbd9772cc70dd9704edbc0dccc3a230afc12ccabf703e829"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_code.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "469500703ec51e03f6592a203e6c496b5b778692",
+   "sha256": "0f1f4aba342698e8c9dba3982a83b2838e25986802d5c606ed53bac57719c4aa"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_delete.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c7cd28b152988a787ea8ad6e010d8f7fae076711",
+   "sha256": "4a89bf06025157f1a239d554ce90ec88166b5e354161b33fef56202a6dd7ae28"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_delete_forever.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d6712fd720d1a7a698821f51fd68f8a28b5c7a9b",
+   "sha256": "9f87e7414fe9309bf7e726d327b78ec4f1fc693a31e88cf672ef7cd4e11cf692"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_disclaimer.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3e107634fd9a4dacbcab071428faf4c914ce6eef",
+   "sha256": "95c426bcfebcba8490eff6d0b69764fde1cc9dd8ba56911de4e9e6729858b5e6"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_download_cancel.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "11e06bb830b03152934b72f50ba3681e985f7812",
+   "sha256": "9e931733f100a93c30335d7aaf59cf9cc5d3d6a42cef351e772955f1f448a301"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_download_fail.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "f2c7b339520e9829caf8547c71399bacd6552e43",
+   "sha256": "f16be3e5de0f7e179446d1da89b2a014da6390905f1f9425dbd0b0be43563c0f"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_download_manager.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "09f259d138f19836f44c2f224491b4b361bce6c4",
+   "sha256": "24b25a05892eb8eefdc3f78d249ede2121b4cba4946a1a4683cd11952b579ac9"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_drag_indicator.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0e8f642b6da704965e4483c399fd9e9a64f1e4d2",
+   "sha256": "7f1ae4b097aff21dcb29bbfb3776e40b819c77811bc63b55bca650983d032b28"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_ethereum_eth.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "acf728a63334d2c8e5111650e02ad82b0bce73b2",
+   "sha256": "1b7c92b404c6e295d6960042692db5f5a0baef505ae88e9f2e4dd63314075926"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_experiment.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "12fe3025d8ae552b089b7f81ee8a2400247fbf16",
+   "sha256": "a6ae9cf93a31be05671939ce1fd6845c26f1bb8c5ff0c094ee8efa6a3044e905"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_faq.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "00fce29ed52b9bdf8a7bca020f818f9a888e9680",
+   "sha256": "1d9b7354ccf8d90bbc21202b5f01ab5e4abbd97954f57571207db9525d877f72"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_favorite_checked.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "bb276a64642d5b170d49b126349599d24f0fce8d",
+   "sha256": "26ed92c21f199f33fb95bc8751f312c4898fb375c469cc457d4ba81198e5102e"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_favorite_unchecked.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "38f3d012f2ecb8569eae553788f5214a78bd4c47",
+   "sha256": "ced1a5599596b0a89f26f9a167d3ba1c563d2a6a8d8d4d7c2ebe8abdc4151bf1"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_fdroid.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "fe4727fd8c2dbb37fa62a87a6638f18cf738069b",
+   "sha256": "56b783e865f02453e0ff7ab9d65a681d8ac387fb3e4e85e6ad7557808d9c9e19"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_file_copy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "132bd3b2f41b3456e2dee34896b3b34cfa6cede0",
+   "sha256": "e40a000c3fd81084322232d9cade9b10c747aed297f226d8d6793d1d6d097b1c"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_games.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "7afec95229ed2f19d408566b60a238a3e3664b3d",
+   "sha256": "14fad8c3fc54d5bc86e7fd4f619ee5ddc976b68de1168e72e5f8c2c320f2ba5b"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_gitlab.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "21dfcc31bafb7a4636fdc1fbdd4108e3b8095864",
+   "sha256": "8585cc35bbfed80281153f61bbdaff33c5704da424c9061f6c2f1ae8e98b3bba"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_google.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "e870a341fad66438093bfa6639f8f03999582afd",
+   "sha256": "eb1bac471c50e1a2ba74e813bb8b10d4c4e0da7edca35b70ac44a916a286751e"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_help.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "09e4af325339d9d7bcd509473145433e15a1f3a1",
+   "sha256": "97028e05a41cdb89a92a043ea1ca7c8f8eadf410a371b68374e460e957ed499c"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_install.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0dc507c2987930c51eae1b5a7992fea5ba29642f",
+   "sha256": "a0d1f6dbcf59160ea426ac20a58fe8aabe2b68566e8873686f7f3f69ab4e020c"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_installation.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "79ae34983658c5b6b280c77e3affd0e4dcd424d2",
+   "sha256": "e791ea71cc1b4c8c6f87dbc053a3b8b35b60f30da2ae2a8bb70a175d7f3775b4"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_keyboard_arrow_down.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3ae9a5c4134d4542d45ed6e434806232609877ff",
+   "sha256": "c6bcd20a2389af0b790b496fdd488701b0eaddb0418bec63f60a6a52069c1dec"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_keyboard_arrow_up.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3cd41e7757baf2a487b4be4762320b920f517960",
+   "sha256": "a43e3e5b2c9325b0beadc31b83bd143c61bf797c698a9c464936dcdfa1efe64f"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_language.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d1cad577f69a69ee5b982f40f422926741aeaf9c",
+   "sha256": "0882c153eeccc4fbab25ed604e7c9ec4e176f96d7879d6dd6d8958e8000c8900"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_launcher_foreground.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "modified",
+   "blob": "fb64e9f145ceeb2f367d4c59094d22a134d157d6",
+   "sha256": "3ea7c2d9dc1987f401ce44e42876895073eb435534084b17c6462797e9c04251",
+   "upstream_blob": "0445d343c428bbf8630d35807c5e34d93b2d2dca",
+   "upstream_sha256": "4740ac810ccc41fc286d4feb823cc58c7d5b0203862466ce9607d7df291b506a",
+   "patch_sha256": "958d2320d9db5eff8496488814052f3688a65feca74be31b281a1eb38b4cdb5a"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_launcher_monochrome.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "modified",
+   "blob": "fb64e9f145ceeb2f367d4c59094d22a134d157d6",
+   "sha256": "3ea7c2d9dc1987f401ce44e42876895073eb435534084b17c6462797e9c04251",
+   "upstream_blob": "74c4316c438ba7fe1cd2728ae011e88c7c544d61",
+   "upstream_sha256": "7b619de6e7ae9a5d0ecea66e3c9c2bad7fb4b72cd72c37b006744dbcf0f8acf8",
+   "patch_sha256": "79ca48803f91ac078fb89ff3b07f68f2281bc5f5c07ad087d81292123936406f"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_libera_pay.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "4ce50cdc2740f944a0d2d4011a6cac4cbab3282f",
+   "sha256": "9ab45d3ba6ac0d27030e4373216036d0cf4c68ecc03123e5223bb3139b7d1ffc"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_license.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "5e8c6b33aa0a72cb035389961fcc0c7785d59a20",
+   "sha256": "5b9fcd91117b5a5d23535f3bff1f74ee255cc136da66987791071f0f893b3ee6"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_list_check.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b7ff873cd3e3f0742ed3403161b69e18350a1f0f",
+   "sha256": "0f87b4c616fad447d2cf6e7035b0e9691f53091fc791ba372146d82652fee62c"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_lock.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "bb9b49d14d34f98bdf0f5f379acba8b81ad2a11a",
+   "sha256": "899dea4caf29ba3be97d005acb5de896cd42e3743203b952d244956a5fdb7d0e"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_logo.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "ef15f92a3aaa10185671d5d5151086bba256957e",
+   "sha256": "596776f9405d53350cc7749e700cb1401b78b308092d6ff5042031831a901b5d"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_logo_alt.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "modified",
+   "blob": "615faf383bde90077228b44c45114e2e166d2648",
+   "sha256": "c9ab6430ca8cdbf3948fac8f7882bea220b8db901b75f80c95066bd42ec40420",
+   "upstream_blob": "5427b481ad82d82e68bf2607c7ee05d74b514832",
+   "upstream_sha256": "5d5477083c2f7f3a3d71151034a895f3e75d042089422782d9bee6366cdb0cdf",
+   "patch_sha256": "03bf2302199189e2d0036cdb80b166098b273cac8779f785d106b507b091d2c3"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_mail.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "8a068e2f056c4b6e4e2594fc1106e5304fbc752f",
+   "sha256": "8792fa57967ca1847335003dc8d3c8dec18b7151e6590edbe91a5117b4d5d2a4"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_menu_about.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b07dc7438862454e308d567817fd107ac27a3e7c",
+   "sha256": "30b6ba61813a6adb190154a463769ac26beb9957161f24481d689bea3f41bae5"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_menu_settings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "e30126d8cafe8e007a5e093a0a474e8cbc13907c",
+   "sha256": "baad82f0c39bd81c5e7e44363b21146cda532170f0cc5d6f128d491c2f413aa7"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_more_vert.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "eefd99c95dcbd624acca88acc69b673cbaad9391",
+   "sha256": "60e1de4c3810c22adfb8d61e4e312c048fb224d14d58194c1ea33ee4915c8dc3"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_network.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "234a2c98f6d23df693f71d93b4a925cc430f5f41",
+   "sha256": "4dc9d020f20b9f24688cd4b1a8dfffba31b9782c6c1ec9b661e2784d1d1a1b23"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_notification_settings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "7bf684c3b2d8734054c0a306017b98f8c0d62680",
+   "sha256": "77c43789db1ffae17318935973556351b3a3dbcacf71949bc91bc118f7fc96e4"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_notifications.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d4470d81f9a086e69fd4fd1d926ff52dd2da2d5d",
+   "sha256": "c14ed4519555d388b0318f48cd2abca0c2c285c3d73af711bee9657ec6b9030d"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_paid.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "5ac894297ecdfdd4af98b48f920b4fbd8d66c66c",
+   "sha256": "58c5222578112f56683f1243c1971fea17e86e201c056b64c7503b81333a2815"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_paypal.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "425a3d432e18e332844906bf1ad4bf1950ddd532",
+   "sha256": "9c8bd96d31e3abdbd926a3928625398567bf63268739d7e82ecd6d7e62de9679"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_person_location.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "4e84229976539b6993492271233023871261301a",
+   "sha256": "96e8cfb76ff0d1dc7b6995b6a80dc144ab2d7bc56d09a6460e90608aa997df12"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_privacy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6474c2bdc2245480d701821af609b013b1098ba5",
+   "sha256": "84bbf51900307b3625efc0bfae12e0bc83ba6e718426763ba4274cfe8e1a4961"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_refresh.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6d64b8d9362c01192f0e4006147c47054f428e6a",
+   "sha256": "ea51396afca7f96825e8fbee291e1eacd73a82480f30bfa1646bb3e66942d021"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_round_search.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "25e8285bc31c90020b99f20f819e3135bedcef21",
+   "sha256": "74fd6196a31c55a1871358fed8464cd1b27eb35142ac8d34d2c81d7ee26c5ddf"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_scan.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "f448bafd0c3a811ec8d0c0d381f9e3b7913eb0a7",
+   "sha256": "a871836b054704ab076a5cbf9a0d506c19d64d8d357a6d08ccc172aaee6ab743"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_search_append.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "609fc102f7d95db7f24ab8e3319c3cb5f21d348f",
+   "sha256": "24b8066b22a36f1ab483c4025ae28ca36895f2a956ff883fd8ddd4b21aa6045c"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_search_suggestion.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "234ea7987040b98194a228c14252a350fbff42be",
+   "sha256": "dd3c7fecff344cd314647e48ea1299438220302c6e06380ba59c8937f86672a8"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_server.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d0b8a655ed683cdb1e47aa79303ee4823b1dc97f",
+   "sha256": "6cdb80a789d9921457478a2a192dc7c8728ac9c6913ca018e3e9fe96eef138ce"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_settings_account.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6b5913586acdecb95a588294809be34ca09dac14",
+   "sha256": "498834a7a2b59dbfc8d0867c510b78b40edb588e1e0a5d5827aa9cbb16cd6249"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_share.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3f697951e76944010a939de17294f5f893b018ae",
+   "sha256": "24babac73518163bb83780237127767dc468ee4b60838bd9261073437657605a"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_spoof.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "386c092be582395a96a9523481be057e41d59004",
+   "sha256": "aecdd3787bf9f1471b48c25364ccbf86eb60eadb07d8c562924f819b7c1161f4"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_star.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0d36017aefd0d8c144c9b13e9942199862b5469b",
+   "sha256": "e78ce35e254bcc00ea037b4d2f7eb6140e926bffe381999ad5182015a749f360"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_telegram.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "43f774972cab1811d43193856461ef7ec513565e",
+   "sha256": "c93e036274231b3c32af6f2a79111943238131c3982205705bfd124ab3327f70"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_tune.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "ae5e3211cda19d9db929f97488d38201cb2697f0",
+   "sha256": "447ac2c1ed128924f4263f6b8d56c10aff007906df6c99e06920008105b66fc4"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_tv_banner.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "e738f9dc58bb82095e7957568d9d14e8486b1a3a",
+   "sha256": "f614147b8392e2631c747c954685178686d4fdaa70c4ffb39c9fdfca149c927e"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_ui.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "831bc0d6296602cb763995f97f2eaab102a40a55",
+   "sha256": "2fefbec4e9000d386bc291191ff31bc6f40311279ee9d548aa52c657e920fffb"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_updates.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "ddace5151cf9d277a14d9a76817d182954283c8c",
+   "sha256": "e8a84fa36deead020cfd9cee0bab04ab4c81b33818a9f297f75264c01e007377"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_visibility.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "7fbed391c3acb6073c803d285c83bb098b7c9791",
+   "sha256": "7de8fbc60bf257bc26b7989087fc3bb8896ec4a6d7999be35a073e7b2d5c4e0e"
+  },
+  {
+   "path": "app/src/main/res/drawable/ic_xda.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "2f71154d0b199b2cfef4cac077fdc4c98ff10b9c",
+   "sha256": "90cca5b67ae1bbf1f43156832400a18ec83a242a1734772c6dd7f489276c4db5"
+  },
+  {
+   "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3fd3ed6d5cef824cbc97c7bb382ad52e63cd1068",
+   "sha256": "331041954b2e322cab8cf1deb80364ded2e282bb2049195ca5412d8aa1b5be8d"
+  },
+  {
+   "path": "app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3fd3ed6d5cef824cbc97c7bb382ad52e63cd1068",
+   "sha256": "331041954b2e322cab8cf1deb80364ded2e282bb2049195ca5412d8aa1b5be8d"
+  },
+  {
+   "path": "app/src/main/res/mipmap-hdpi/ic_launcher.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6852989938e8fcfd1f4b134bf48e8f7f5b655b30",
+   "sha256": "faa9671f0bd701a59147c58083971597987b16da5e3ebacd7ea0673e19415f6a"
+  },
+  {
+   "path": "app/src/main/res/mipmap-hdpi/ic_launcher_round.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6852989938e8fcfd1f4b134bf48e8f7f5b655b30",
+   "sha256": "faa9671f0bd701a59147c58083971597987b16da5e3ebacd7ea0673e19415f6a"
+  },
+  {
+   "path": "app/src/main/res/mipmap-mdpi/ic_launcher.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "5769c31fc0c36b9d5755267a7a63c01a6eea48a2",
+   "sha256": "5e0df2e182be05b896cddf43fca240bf62a338f91f3574fec1e2996f0b31ddce"
+  },
+  {
+   "path": "app/src/main/res/mipmap-mdpi/ic_launcher_round.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "5769c31fc0c36b9d5755267a7a63c01a6eea48a2",
+   "sha256": "5e0df2e182be05b896cddf43fca240bf62a338f91f3574fec1e2996f0b31ddce"
+  },
+  {
+   "path": "app/src/main/res/mipmap-xhdpi/ic_launcher.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "fff4e420e49f89cb0685bc44672b53f1db75b7bb",
+   "sha256": "4a5eef68a026b6b718939cb2197456d483b693db3d5bc434d1f22df43184f62e"
+  },
+  {
+   "path": "app/src/main/res/mipmap-xhdpi/ic_launcher_round.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "fff4e420e49f89cb0685bc44672b53f1db75b7bb",
+   "sha256": "4a5eef68a026b6b718939cb2197456d483b693db3d5bc434d1f22df43184f62e"
+  },
+  {
+   "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "65ace096d96cdbdb33ebe78faf48d18d07e8f465",
+   "sha256": "79495a1b71ecacdb2a5f4bd42a2270f3beb52058c13fbb938dc50c79d92311e6"
+  },
+  {
+   "path": "app/src/main/res/mipmap-xxhdpi/ic_launcher_round.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "65ace096d96cdbdb33ebe78faf48d18d07e8f465",
+   "sha256": "79495a1b71ecacdb2a5f4bd42a2270f3beb52058c13fbb938dc50c79d92311e6"
+  },
+  {
+   "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6b2ab3c26be8e38b5374463186124a6b305b4224",
+   "sha256": "01641f1a3a23245e24f1b2ca82eeb2375e08620497879455d94a1faea1b2f6c1"
+  },
+  {
+   "path": "app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6b2ab3c26be8e38b5374463186124a6b305b4224",
+   "sha256": "01641f1a3a23245e24f1b2ca82eeb2375e08620497879455d94a1faea1b2f6c1"
+  },
+  {
+   "path": "app/src/main/res/raw/google_roots_ca.pem",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "25948a10b4b482af4057b0d2f3ff345dc9e502c4",
+   "sha256": null
+  },
+  {
+   "path": "app/src/main/res/resources.properties",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "467b3efec9f746f8f1c19a6f37070756a3dad816",
+   "sha256": "251a404fe405f2bf3dcc0c86c3dc4218d4959f759e6c8861a02c2dc1dcb745af"
+  },
+  {
+   "path": "app/src/main/res/values-ar/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0a604c112a363bf7a4286c2c323d2e42d7c3a5da",
+   "sha256": "7af8eefe6b648f18dbf6a944d44bbbb7bc4794556ee6eb501abf14c4f8e812cd"
+  },
+  {
+   "path": "app/src/main/res/values-ast/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "f9a278c4b7b3989996286f708da69daf1bd8d084",
+   "sha256": "a5337a4e3c82b011e09733026c1a7513601f908ef487a094055e6de2cd9cdafa"
+  },
+  {
+   "path": "app/src/main/res/values-az/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c2524955f6fc1a18db13311f6101df950fbb9428",
+   "sha256": "0e2f4c69e86ae19564f1b140d2321174a7a0f3a503ab29102f138cac7358c36b"
+  },
+  {
+   "path": "app/src/main/res/values-be/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "56c372f7d33997322f05ee457b9a264afbc204de",
+   "sha256": "b48b03db5e69f9d243458ec9a5205b84e8f45bc99d477c78fe7ee7e7d2f7b1ac"
+  },
+  {
+   "path": "app/src/main/res/values-bg/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b9568e62e70af54cd3c9f212b5b9b7648abc957a",
+   "sha256": "25826db0f74da78ce0089fc2e9757540f2b6b0484254ab8f8a5072a0281c000c"
+  },
+  {
+   "path": "app/src/main/res/values-ca/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "2743917c5164f6109c352a55e53dee87c29c4a91",
+   "sha256": "6e051a5c911e50d4cffab766116ab4af16e8675fe1041c7abb1e659faf0ad5be"
+  },
+  {
+   "path": "app/src/main/res/values-cs/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "04cf8c45551858a4c91d8d5799b96e769983344d",
+   "sha256": "19b0b02c0b96f5cb8da8cc4dcc819b50ea954c560f993b9813d99f3a1a4bb969"
+  },
+  {
+   "path": "app/src/main/res/values-da/elsy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "59ef877002034ac6113aac5c470d61e436f50f84",
+   "sha256": "bd68ab137e7f8a538386fc5d80dfae9120fc758aa400862dad0febe0e3f12ea4"
+  },
+  {
+   "path": "app/src/main/res/values-da/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "2867054ef405fcf360b78a3eddb3c0ac8890982a",
+   "sha256": "624a2a6e12c35e0dd67e0105c3b1096ac415818c2f642c3fae3e6c21d628dbe0"
+  },
+  {
+   "path": "app/src/main/res/values-de/elsy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "bbb1c6d8a405d2c4e13e45722f53c17f9d368da4",
+   "sha256": "ea6fbb4aa9344cab0a7f37e52086c1ca53666c6841ebfd875d8dc4c94e8f7584"
+  },
+  {
+   "path": "app/src/main/res/values-de/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b50c63fab161f1827f627731d4bc45803a0fc74f",
+   "sha256": "02e8d7cb42779ec301349e24e65d340b5852d9672f9cdeae539efc22faa70daa"
+  },
+  {
+   "path": "app/src/main/res/values-el/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6ec595e294c3c8be97a40e973fcb4f9c76e9e27c",
+   "sha256": "2433a8a060be44cb5830e3e0e084fb40c05ef0ef5ecf4492d26f92eb186a166f"
+  },
+  {
+   "path": "app/src/main/res/values-eo/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "4923f3e9adcd7d04425160b5546c6bab5e919b60",
+   "sha256": "d39f8284ab1eb12727f3613d44ab33ab08fbaff6adb85380dd95f9e00656ffda"
+  },
+  {
+   "path": "app/src/main/res/values-es/elsy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "67c6d1bcfd39d9251afa6ac3451e09682c26fb2a",
+   "sha256": "7328d9c1ca8e51e5f5df138d15d0d30da0395c4c680dee8e96fbb28f975263bf"
+  },
+  {
+   "path": "app/src/main/res/values-es/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "4f5c0aba226bf7981a1562e19be997f5bde4ddfb",
+   "sha256": "60a7cd8fc85f2b7657a02af48d6b6e77349092cde2a0ba1c0afb1543144d9a6b"
+  },
+  {
+   "path": "app/src/main/res/values-et/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "69d5f83da8e64793775b58ef30569ba162e7ce55",
+   "sha256": "cba28ae9d3e6b27302e7061bd630a06d35bf11608ab0de3383b0b51db87c199a"
+  },
+  {
+   "path": "app/src/main/res/values-eu/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "eedd4f1f2cf5219ab805ee51aeeb514bd7709272",
+   "sha256": "3b5fdeec9619b84635b117a636db646d2390859e279e95ffa20e36a3133011a9"
+  },
+  {
+   "path": "app/src/main/res/values-fa/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "880e39c739b479dcae9ae0f7bca2af90f75fc820",
+   "sha256": "29ccb513e8de32e96a77bfef6e52e32f8bc01557990c2363698db1ad6af70d32"
+  },
+  {
+   "path": "app/src/main/res/values-fi/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "eafd9ec640e2c98b53cc49fea387269c5f2e955a",
+   "sha256": "be7d9f4d0e7d221483b274c94ea90bab0f4568ca707d3818c2f88e0dea348fa5"
+  },
+  {
+   "path": "app/src/main/res/values-fil/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "49383438ba00ccd06e0b3b2572e253f6b8763eae",
+   "sha256": "38cd7c82d194c9ff277547d6e3069516439530b5c4cec2183ba005f6d745cc08"
+  },
+  {
+   "path": "app/src/main/res/values-fr/elsy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "57dea4f1a4055fb878d527cbd57a32fb8eaf0091",
+   "sha256": "7265f0d190e5ce52de731c007315ef2720c8a050c5239d1b404d5a8fce7f2764"
+  },
+  {
+   "path": "app/src/main/res/values-fr/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d9ff62ad66519daee13d03aa653fce0e30e431eb",
+   "sha256": "f4513d76d149c79e61128602e91ea78bed72c679ccafd9c7c6edb4d17e723b6e"
+  },
+  {
+   "path": "app/src/main/res/values-gl/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3296b94f901d20e0a0070199e130f9574368f679",
+   "sha256": "01ef75adbc96a78c132d748a47db15a0929aeeab71ea815a21100b07a42c6be7"
+  },
+  {
+   "path": "app/src/main/res/values-hi/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6932e2fd7e5625ac0de135bd017db508ee829fa3",
+   "sha256": "51064872b0237bab8ce917874b18e58111d5d9b9bc89b77e18d08fdcbae882b7"
+  },
+  {
+   "path": "app/src/main/res/values-hr/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b012e3cde4add6a40ba6f0ce37ebda853f513b21",
+   "sha256": "36e2608d0fdcf496f29b612de7e62b4afe644a780d6311855f981cfaaa3f5004"
+  },
+  {
+   "path": "app/src/main/res/values-hu/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "fff2ec5447b77cc750382be78db51c5c6c9210f2",
+   "sha256": "3704571ec79d099cbafaa05e54377ae955eee5b84e766f340899302aadcde4cd"
+  },
+  {
+   "path": "app/src/main/res/values-in/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3d2cba5ccdfda0f4cbd2e65df467086dd87c8cbb",
+   "sha256": "d1fcdcb066dc36c179f1bfb4d2d3aa1a2b5155cf549015ca3adb6270cdb45899"
+  },
+  {
+   "path": "app/src/main/res/values-it/elsy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "b4e5edafeffd70453508d1a5ef9d15dcb3b9f996",
+   "sha256": "35f1168b8d9333f54234cc04226e3df6763895121860ae964c89301ef1ec092a"
+  },
+  {
+   "path": "app/src/main/res/values-it/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6512ab651867deee2c565c6d25cc820f6741bb58",
+   "sha256": "a1a3471137e2df376cec13e7b562875e44c4e3fb7b107bb9107e9bbee408326f"
+  },
+  {
+   "path": "app/src/main/res/values-iw/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a935dd8d9863308c35840e6a619614a5cce2b611",
+   "sha256": "79b26f4ceec43f2b7aa5bfa393ab3d2c840ab987daa31dacb5ad8af4507ea685"
+  },
+  {
+   "path": "app/src/main/res/values-ja/elsy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "86aab7252602c552dbc20301071ae4dcde71633c",
+   "sha256": "2bf4304f937cc7bc3fcd32faa852149eda1cf1c394cbd47d108171754e5123b8"
+  },
+  {
+   "path": "app/src/main/res/values-ja/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "6266b8b36cfa19fa9738213e188f973900dd524c",
+   "sha256": "9fe4b952b5d020b1bea7690e200ae5fd8a5bceb04b1847eb4f6e774ec151e4b9"
+  },
+  {
+   "path": "app/src/main/res/values-kab/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "391a302cf132d035357bc9c2f7e4401783a2338e",
+   "sha256": "ccaaceda65a30d16a7beeb463f9788871ed2733c48ee69e1106e73c71afae3fc"
+  },
+  {
+   "path": "app/src/main/res/values-ko/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3d160074e2bf0de03700ce2f35d1a29a5e1eef9f",
+   "sha256": "d6446392ec1847e68c9f04e43d299198ce0f4d68791a598e7af120ef712954d8"
+  },
+  {
+   "path": "app/src/main/res/values-kw/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b945eb151fc62eb1f57c4d097eb8aa891ea38a25",
+   "sha256": "4c0ae0812129133aba20d952b1a8b93159688a39ee35aef07baba320b7cbd63d"
+  },
+  {
+   "path": "app/src/main/res/values-lo/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3a982d5e6d87adca6b643b1520c257e05ec51623",
+   "sha256": "236781efeb8b1a9cb600ca3ff61558e7c3cc69e4d5d9c81ba1a5acf2f62b3ee6"
+  },
+  {
+   "path": "app/src/main/res/values-lt/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "ef7d8b1db34d8ba3200f7142cef8f0c78e56b126",
+   "sha256": "44fdb9190ad4b9730489a0006c458f1c08c168d28b3298c5ffe07bd36723d482"
+  },
+  {
+   "path": "app/src/main/res/values-lv/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c875293117a7830407159779a29f3f5e62ca2249",
+   "sha256": "a2f4cfd32abbf39de08924df08d6a4fef4ca4c504d20b6fe95cc6621a2a432c0"
+  },
+  {
+   "path": "app/src/main/res/values-ms/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "04ae18ad4ae39bd4770c602811efbeb6c6d478f1",
+   "sha256": "131adb220d2cd5cc7a6d5dbaf0ba0be7fea1f3826b570b2469ba0055c51ddb0a"
+  },
+  {
+   "path": "app/src/main/res/values-nb/elsy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "d99cee65f8fb489c9da8e22d7921f2ca676af691",
+   "sha256": "832a1afbd2814a1c7af9897afd5a48fe22db98500ba755740eb21ae809826dae"
+  },
+  {
+   "path": "app/src/main/res/values-night/themes.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "4d1ce7072661a496a3e880de3c54e9f4c15733be",
+   "sha256": "295b3530e637c03febf35161b33b0b84937bd36ef44f00e37031f397e1bb1426"
+  },
+  {
+   "path": "app/src/main/res/values-nl/elsy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "84824bac4cba6dc3b6a52d4f6e108c0ab64a93a9",
+   "sha256": "5679bea85c3e98ca03ccbb865935c86b1d41c77c563dec42e9bc9136ec0aab6b"
+  },
+  {
+   "path": "app/src/main/res/values-nl/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0aaba21dd706a14cd59afbe418c038cb62135523",
+   "sha256": "a4598d632f01945adecc6fccdc2c10a68e54977cb0b3cd15862569b0db71fe3a"
+  },
+  {
+   "path": "app/src/main/res/values-pa/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0f66114dba71ea6590500ba7fea92666a13ea890",
+   "sha256": "c8eeb89b19cb26cb9b7f6ef30becb6790b58a705eb4e8cdfa39464da6db15714"
+  },
+  {
+   "path": "app/src/main/res/values-pl/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "c4953c639159a78334b767bdfac2f0db3d80cbf3",
+   "sha256": "ba12c23ae8f8be78eae69d6f431c6838276b7099817df4d8e5b382ab68de9d49"
+  },
+  {
+   "path": "app/src/main/res/values-pt-rBR/elsy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "a7645474daaca4c569c029d90f62191a789571ab",
+   "sha256": "9ae19ef80f3670e27f5b2b974c1e92171eac7f378c5f1379b05fb7133a8fa9c2"
+  },
+  {
+   "path": "app/src/main/res/values-pt-rBR/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "31afdbd0b0fa88b57439db7637e7e88340bbd537",
+   "sha256": "67ca555400977e5e6acc23c0515a709975e2b1eb5189c2ed31ed4b472eafda12"
+  },
+  {
+   "path": "app/src/main/res/values-pt/elsy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "632d56b2723c2e3371353a6bf758a38ec68818ac",
+   "sha256": "694324d63d279cb4dad8fe7c8796ad18c873af4ff0fdd131db2619f721045bc6"
+  },
+  {
+   "path": "app/src/main/res/values-pt/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "849cd99c670cd4f8d1086835ad311190bcd4980b",
+   "sha256": "9d83d790d5324505388827c6a22c03b5ec15ee08f54b9e85e6cb2b4487241de7"
+  },
+  {
+   "path": "app/src/main/res/values-ro/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "4474793e2ae748a9e31bd396048e2c1568df47d9",
+   "sha256": "c39e5840aa75ba6fee98e030e1150e561916aeaba1c01ef62b3118608c58beba"
+  },
+  {
+   "path": "app/src/main/res/values-ru/elsy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "4bc274527a01e55e42d3d7fe5382d134369760b0",
+   "sha256": "82f4aa65dbd8e05dc727fc79ed130065fb136ca7fb069687a4a98458f1e990f7"
+  },
+  {
+   "path": "app/src/main/res/values-ru/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3f054106cfe4c85cae6c5567e70a685ae84d2972",
+   "sha256": "01f7648ef24bc919cf0534e582942c9dc8727145d3091e2efeedd6654a6165e4"
+  },
+  {
+   "path": "app/src/main/res/values-sc/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "b21fb33b8a9bcc3521b2f1d6dd1b2b2d569b9d1f",
+   "sha256": "1b5e621bd73252eac8c75f5d24e78ad8d48279e291bdf46c8fefd02ebeeb0d67"
+  },
+  {
+   "path": "app/src/main/res/values-si/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "388c29db17c61408995e7465ce4dae858621863d",
+   "sha256": "c98d005cf0e7d8237e8d356ea3acd784e3b5cbfd76914a2ac5198a9a1acb0e36"
+  },
+  {
+   "path": "app/src/main/res/values-sk/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "5d81d5000492d177a611e5da86e05ee2188eb62a",
+   "sha256": "6c370bf7b42814cebdbdc137da6a23d9be0c489e105ccade1138e23ea918685b"
+  },
+  {
+   "path": "app/src/main/res/values-sl/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "9a52c83450227ef92209c5cea5dafffb271767ec",
+   "sha256": "c7f87bf40be66d1868a70a7f4d1c63979c77a46f3bf21e6c0644f396ffd2ae8d"
+  },
+  {
+   "path": "app/src/main/res/values-sq/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d75a77cae5cb48936c2e952d86d02ade0d600cae",
+   "sha256": "96bcb5af10336b1b3ed3563d8b6234514c3d649589b912e5cd6b12dcc9df4a8c"
+  },
+  {
+   "path": "app/src/main/res/values-sr/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "06bfd12d5d370bd8310b1341d980e22ad9111c7b",
+   "sha256": "eeb883f49f90d22c5e55963467c3b1dc5d1add09bec88956bbb898f0f1160658"
+  },
+  {
+   "path": "app/src/main/res/values-sv/elsy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "6ba9d88f60085c1bca30a6bae1d8275fb99c2aef",
+   "sha256": "2d2407f0baff6ccdfe3b975e72c92d63d7be8965df713490cf73e1f96eb8d9ca"
+  },
+  {
+   "path": "app/src/main/res/values-sv/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "81520e47b9a02ca6e9259240c80a6b25b38103f4",
+   "sha256": "bd1df3510bb7b60f9f777e8193ebe273e06fd08a155e108f89ddbdb19791dcff"
+  },
+  {
+   "path": "app/src/main/res/values-ta/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "d79c2d2375ad67ea487a5bc56b7fe2b53e4d7a48",
+   "sha256": "32fe1b811a0fba8bd9a54ea7df803d32094649eedee3c83548ce63cf547030a1"
+  },
+  {
+   "path": "app/src/main/res/values-th/elsy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "e367b29174870bad0649071aa6037fbfe7b00494",
+   "sha256": "e6dbffddd74ebc7e8cdaab251ce577428e7f5d0662039b345655c156e7f159a2"
+  },
+  {
+   "path": "app/src/main/res/values-tr/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a84cf275fd5ac5f3415e36cac2c4c0bb87ac5f56",
+   "sha256": "ea39c673850c9b9ffbc330aa055182db8826bc17bf93e49b9d4a896f6ad26f33"
+  },
+  {
+   "path": "app/src/main/res/values-uk/elsy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "78c982c0579d598b7b1140f4f1ccb8e16dd4aa46",
+   "sha256": "558f6d893e8713ddbf203d6917f1cc2941c2e93d1a03da9330ab685ea850370c"
+  },
+  {
+   "path": "app/src/main/res/values-uk/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "9e492faf1192709834dd8ad4ad149f39380b07ea",
+   "sha256": "45fbfab1f0d24c52f375d810efb9606889f3457550f3e95df7b9d59d443ae94a"
+  },
+  {
+   "path": "app/src/main/res/values-ur/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "9608434cbd5d0fe39abbb93a333c71f5911b8e7d",
+   "sha256": "e9accf76670e974335378a4e3b7efcee80032a637b5cf2b1f51a9b3846663b32"
+  },
+  {
+   "path": "app/src/main/res/values-vi/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "4325dfcef705ab00bc415235e30782f81f5d7ba3",
+   "sha256": "7b74d7d030bb098fa5ff4363091557436e1da8501d2f82692b12a398f7ff2100"
+  },
+  {
+   "path": "app/src/main/res/values-yue/elsy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "d721f6012f5eaafa7a1faeb1041fd685f9ab0b10",
+   "sha256": "18c52095cd7f75d93522663de86f80c076e82a318d33cba66db6e6ebbaa7e678"
+  },
+  {
+   "path": "app/src/main/res/values-yue/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "26f2cb941f8eb1bd2c077e44c5bc3c1dbc69bb8f",
+   "sha256": "54b8169a16024cc9a8ec66c03a3f98e636a14483b30420f23b94fbd9f8bc0e3e"
+  },
+  {
+   "path": "app/src/main/res/values-zh-rCN/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "dd01c88564e59c9b9610925e61461ecac51fa466",
+   "sha256": "8ffbc818f0ba9faf1be222dcc7b4d972a3a3875145683a6590ee4c391388ddd7"
+  },
+  {
+   "path": "app/src/main/res/values-zh-rTW/elsy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "d721f6012f5eaafa7a1faeb1041fd685f9ab0b10",
+   "sha256": "18c52095cd7f75d93522663de86f80c076e82a318d33cba66db6e6ebbaa7e678"
+  },
+  {
+   "path": "app/src/main/res/values-zh-rTW/strings.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0dfa603ae25e69ea979c16ec85d14199bc765ad4",
+   "sha256": "e1913c3814ec51fd19409982dd9681ff68baf2da26c2e81e3559c2daedbc64c0"
+  },
+  {
+   "path": "app/src/main/res/values-zh/elsy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "415c6a0b9cd56039964f25ee1b4933246cb0afa2",
+   "sha256": "e433bb5e95898cc0af9912f14d88bc7408b21a43da3a756c0ba63798237eebcf"
+  },
+  {
+   "path": "app/src/main/res/values/arrays.xml",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "d6bc606bffe5ff9807284e56ff12341b27087f94",
+   "sha256": "21d8885d3a59befd39c9e44dbcf695b36c5c53830d0baf42ff96dc7523fa3211"
+  },
+  {
+   "path": "app/src/main/res/values/colors.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "modified",
+   "blob": "9faf0b67ebe3c4730f79a0e59444d068c9943cbb",
+   "sha256": "dcbd0b41ad145b57316bba37d4629802339043cc0c8b489be2246b992d45b737",
+   "upstream_blob": "78e7e8daa99d000fbf77e44187c0833c0612736d",
+   "upstream_sha256": "82a39ba742864b94c41bb270f8c3e03e03bc5ab6dd456ec4d99087d81134bd92",
+   "patch_sha256": "edcbef496f259a81d56a163663e20ba0c2a4ff47302171a8c84f292ec46e93e8"
+  },
+  {
+   "path": "app/src/main/res/values/dimens.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "25ac7173c88fc584ea29f9e3e4ec5c71cecc7d70",
+   "sha256": "de34fcc478b7d6af3ea23810a3b4e6f733190d1f8e14424bca7d42d8199a18ed"
+  },
+  {
+   "path": "app/src/main/res/values/elsy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "b6bb1ea979334283a661b86332f3d45196cff896",
+   "sha256": "3433a02cad9e205f738810b5f7ecf5a57fd6de195940532ad4b5953f23b78e83"
+  },
+  {
+   "path": "app/src/main/res/values/strings.xml",
+   "mode": "100644",
+   "kind": "patched",
+   "change": "modified",
+   "blob": "668f13c337646ec66f5cd5fc39acfde0c84c393b",
+   "sha256": "3f9f58ec150179382257f856f11f0bf258929d6f51a2b38cbea2277503d0663a",
+   "upstream_blob": "d7746d6faa714c1ba850812f95d3b78075e9e6e2",
+   "upstream_sha256": "e391527b530d76c8dfac8306a68df33356e7ac19dda9ab984130523ca35113fc",
+   "patch_sha256": "28028b42dfbc1ecb1faa5b4b4a2ceef55d2101af72ba4649f3e94c18e57b52ac"
+  },
+  {
+   "path": "app/src/main/res/values/themes.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "01baf4a8d8f7ac1d8a0e08208a9f20f1c95b5d83",
+   "sha256": "c2d3743143886278e511e2fb1f1b6860976031fdb8cbdcda951ef7eaa9f27439"
+  },
+  {
+   "path": "app/src/main/res/xml/backup_rules.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "16927c515d08d0f3e1181e7a98fa0dd8bb8ea414",
+   "sha256": "9132624b93dcfafcd798a952135c3d573314d9674562e7567b997b70426b6b55"
+  },
+  {
+   "path": "app/src/main/res/xml/backup_rules_legacy.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "ac5762362ba5282a26ad83356c9cb92076d1b1a3",
+   "sha256": "a42ea0f8acf196cc5fd9fe9d690abd1cf47c45aa26de2daf3f72110792dc3a68"
+  },
+  {
+   "path": "app/src/main/res/xml/device_owner_receiver.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "1154e7339a72f9cb86badd424be7827c6ea0d173",
+   "sha256": "819e23a01ee8a53e6f9b63ca945c615a55d50a99703d1af5948a481d904c14e3"
+  },
+  {
+   "path": "app/src/main/res/xml/paths.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "814855d56554b4df8945cbbd4a8ee089fb1874c0",
+   "sha256": "8a095a33d24c98d9098ecda68e0dce331ba765701ad26a2a2449dea233036916"
+  },
+  {
+   "path": "app/src/nightly/res/drawable-anydpi-v26/ic_launcher_foreground.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "443f3cb73caf2c98046f3208a6312fa10d24f81c",
+   "sha256": "b09bb91f33930c0bf8df3ec6847d12194c900a56ffb6d7a6d4985a4ca36ff0b6"
+  },
+  {
+   "path": "app/src/nightly/res/drawable-hdpi/ic_launcher_foreground_chromelikefilter.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "ffd1e517081f8c28cbb6ba6967f3e9797352d893",
+   "sha256": "8634cdc23ddb95e4b5d7190c21097ee30916962a57a0502c859e6972c89abbee"
+  },
+  {
+   "path": "app/src/nightly/res/drawable-ldpi/ic_launcher_foreground_chromelikefilter.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "53d280fd0210d32cf1c250de17cb1e34c479f2bf",
+   "sha256": "5c54d146edaf9e1b9601b1bda999cc11e9c3d53ced9715ef234bb3b535aff0d7"
+  },
+  {
+   "path": "app/src/nightly/res/drawable-mdpi/ic_launcher_foreground_chromelikefilter.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3b68d5277e1ee2d70a211d59a6c276b8c56aee50",
+   "sha256": "566720a3bdeae4be6907927c9661200c4d5e714b42b9765bbe953c7bcf96f679"
+  },
+  {
+   "path": "app/src/nightly/res/drawable-xhdpi/ic_launcher_foreground_chromelikefilter.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "488481e8f707064cf013aeb1a27a41e5b242c1f8",
+   "sha256": "3ae5f5b755cd05a77c401356ef9ef5d11a220da3a3ac58e1896fdbcc65bc698c"
+  },
+  {
+   "path": "app/src/nightly/res/drawable-xxhdpi/ic_launcher_foreground_chromelikefilter.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "35f07000761bb53104c630e1304e54355c0769dc",
+   "sha256": "bc9d3b77bee0087bf38312adfbc143e183d84c22101b4834669faca5e406d237"
+  },
+  {
+   "path": "app/src/nightly/res/drawable-xxxhdpi/ic_launcher_foreground_chromelikefilter.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3c0e800247181a04fdb8ac9745b2e3a6b3bece38",
+   "sha256": "f15cc854fe90fb17215bf95de915ea29dc4fd2b60b4dbbd67ad08b9be0f98a35"
+  },
+  {
+   "path": "app/src/nightly/res/mipmap-hdpi/ic_launcher.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "2de4ffaca16d74cb8a97e465b8865cdd61cf9ddd",
+   "sha256": "ba7296458a9d2979f295b5ecec3b728c384b297cde36133a38b75a9cfe4742b4"
+  },
+  {
+   "path": "app/src/nightly/res/mipmap-hdpi/ic_launcher_round.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "2de4ffaca16d74cb8a97e465b8865cdd61cf9ddd",
+   "sha256": "ba7296458a9d2979f295b5ecec3b728c384b297cde36133a38b75a9cfe4742b4"
+  },
+  {
+   "path": "app/src/nightly/res/mipmap-mdpi/ic_launcher.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3ad98c226b0bf7ad8b7118a8b3849aa5bb3273a3",
+   "sha256": "55aa9549858421d1192405a21d12a277c0aa80d1ae0c368ffd6135766eebef55"
+  },
+  {
+   "path": "app/src/nightly/res/mipmap-mdpi/ic_launcher_round.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3ad98c226b0bf7ad8b7118a8b3849aa5bb3273a3",
+   "sha256": "55aa9549858421d1192405a21d12a277c0aa80d1ae0c368ffd6135766eebef55"
+  },
+  {
+   "path": "app/src/nightly/res/mipmap-xhdpi/ic_launcher.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "07d5a2a6917eba8a6fdd667d26a378f7cabaffae",
+   "sha256": "b46ac419a9645f0f2c3e30503f7e87d92eb0039036a640b0b5fc901e0b31c738"
+  },
+  {
+   "path": "app/src/nightly/res/mipmap-xhdpi/ic_launcher_round.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "07d5a2a6917eba8a6fdd667d26a378f7cabaffae",
+   "sha256": "b46ac419a9645f0f2c3e30503f7e87d92eb0039036a640b0b5fc901e0b31c738"
+  },
+  {
+   "path": "app/src/nightly/res/mipmap-xxhdpi/ic_launcher.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "334b07fa6c60fb188ee51aeabbfe8b345a7ade99",
+   "sha256": "f89f9843e6f0b5e298aa47f373838a916638123a387bc949576b00a0272bcdb5"
+  },
+  {
+   "path": "app/src/nightly/res/mipmap-xxhdpi/ic_launcher_round.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "334b07fa6c60fb188ee51aeabbfe8b345a7ade99",
+   "sha256": "f89f9843e6f0b5e298aa47f373838a916638123a387bc949576b00a0272bcdb5"
+  },
+  {
+   "path": "app/src/nightly/res/mipmap-xxxhdpi/ic_launcher.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0f821287169ec2d678a545ff4935bd5d5919bcc6",
+   "sha256": "539b12ee41e316b4b6882563968ce71babdb3c8c40690adfa77f2e5d11f06d51"
+  },
+  {
+   "path": "app/src/nightly/res/mipmap-xxxhdpi/ic_launcher_round.png",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "0f821287169ec2d678a545ff4935bd5d5919bcc6",
+   "sha256": "539b12ee41e316b4b6882563968ce71babdb3c8c40690adfa77f2e5d11f06d51"
+  },
+  {
+   "path": "app/src/preload/AndroidManifest.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "8a0081798a302c9932766678c9993b6664a9e6b9",
+   "sha256": "840d4aa2fb465c8862378a3beee4cc85b0db71f412210741eb17997b8e4a1f34"
+  },
+  {
+   "path": "app/src/preload/java/com/aurora/store/data/receiver/InstallerStatusReceiver.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "13a0c36b1ab1cbfa074603c4011b4d9fae886405",
+   "sha256": "930c6e8149108b537bc7722e07420f2f461e0855db7f39cbd4f8b88dbc6b261d"
+  },
+  {
+   "path": "app/src/preload/java/com/aurora/store/util/FlavouredUtil.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "4abc78f5428542ff55bc0c5f0b5f467bf2334aa0",
+   "sha256": "630a91ef02d7d412f1ee4b28b7025aa646e0d4e22e9cdc5b8317b2d533193683"
+  },
+  {
+   "path": "app/src/test/java/com/aurora/store/util/BsPatchTest.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "3605e3749e7fa3c1872de9e880270fea305dd149",
+   "sha256": "f7557c9ab42f027eecd296788f2898a8a5d7bb6ddac60b1ac458a8a5ec7d588a"
+  },
+  {
+   "path": "app/src/test/java/com/aurora/store/util/FrostingVerifierTest.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "f778253eb97317dbcb7b0bcf40270e0fba55abf6",
+   "sha256": "0691f3014437137397f0086fd8ca6708ad49423f9e8a00dec169fafba9d2a8ac"
+  },
+  {
+   "path": "app/src/vanilla/java/com/aurora/store/data/receiver/InstallerStatusReceiver.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "13a0c36b1ab1cbfa074603c4011b4d9fae886405",
+   "sha256": "930c6e8149108b537bc7722e07420f2f461e0855db7f39cbd4f8b88dbc6b261d"
+  },
+  {
+   "path": "app/src/vanilla/java/com/aurora/store/util/FlavouredUtil.kt",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "4abc78f5428542ff55bc0c5f0b5f467bf2334aa0",
+   "sha256": "630a91ef02d7d412f1ee4b28b7025aa646e0d4e22e9cdc5b8317b2d533193683"
+  },
+  {
+   "path": "build.gradle.kts",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "2c4e746265df2d28b4def9909e83c0ec683fb03d",
+   "sha256": "78e2defa45f23ab3eb17519e7522b0621d4901eb25778a4555f52c0f0d7749a1"
+  },
+  {
+   "path": "gradle.properties",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "35c8bf8724f28a3a0aeabcb6ebd053296f7e1d6e",
+   "sha256": "be189567ac7a47623aa1011878f8d65612c84ded20e257daa8e61a684eed4c85"
+  },
+  {
+   "path": "gradle/libs.versions.toml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "a4ed84d6baccebd0b81284bd20a5420bc0a7831a",
+   "sha256": "c8ffbf4b2fff133b2ff08d55c842a3a27c5710a2b5ccb4d017ad795ca75b4bae"
+  },
+  {
+   "path": "gradle/verification-metadata.xml",
+   "mode": "100644",
+   "kind": "source",
+   "change": "added",
+   "blob": "13ae5f31ab3baabfc44b1554881f4e909e118e72",
+   "sha256": "e1fe516886b6bc35ebe9097bbe11f30fd525c9dde9335fec8a8e2b6f0aeb4b2d",
+   "note": "Gradle dependency checksums"
+  },
+  {
+   "path": "gradle/wrapper/gradle-wrapper.jar",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "b1b8ef56b44f16b14dc800fa8103a6d89abb526f",
+   "sha256": "497c8c2a7e5031f6aa847f88104aa80a93532ec32ee17bdb8d1d2f67a194a9c7"
+  },
+  {
+   "path": "gradle/wrapper/gradle-wrapper.properties",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "65d8749eabe0ced0bdda3a2cafb2f10019d9ddb5",
+   "sha256": "c629b14195c2b627ef184fba4416f5dfce6f69c8b088230965bf3f77b8a1a7b4"
+  },
+  {
+   "path": "gradlew",
+   "mode": "100755",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "b9bb139f790567973216cd313e69ae65789c3754",
+   "sha256": "ab5c0cad16305af2e619c159c1f58dd68d07fab9c11e36701e109c0277407f7a"
+  },
+  {
+   "path": "gradlew.bat",
+   "mode": "100644",
+   "kind": "source",
+   "change": "none",
+   "blob": "aa5f10b069f900bc9fd9db60245e8f18403bb7a0",
+   "sha256": "475c4f08cd57cf2faa819e7f36d72aa93f0ad646ea23a8f7fa3ef54dee1cbc52"
+  },
+  {
+   "path": "settings.gradle.kts",
+   "mode": "100644",
+   "kind": "upstream",
+   "change": "none",
+   "blob": "9b265199cfd325874cc473a799cceabfe6a1d723",
+   "sha256": "cac187f0c27d1578723ef2a74fd6063b523809492d2f930b9740371c227298f7"
+  }
+ ],
+ "excluded": [
+  {
+   "path": ".gitlab-ci.yml",
+   "blob": "7b4d95a18a79d281ad60d1408544732f56c45caf"
+  },
+  {
+   "path": ".gitlab/issue_templates/Bug-Report.md",
+   "blob": "09b8abe8658746183946645109a4607f343088cf"
+  },
+  {
+   "path": ".gitlab/issue_templates/Feature-Request.md",
+   "blob": "d3296ce49f12995e942e59dfa2db8d0d417c0507"
+  },
+  {
+   "path": ".gitlab/merge_request_templates/Merge-Request.md",
+   "blob": "65cb6539defe7b384adc5c2e685eeeaacdd7a273"
+  },
+  {
+   "path": "CHANGELOG",
+   "blob": "cfbb290489cdd6d2f422a6dad7ee3a5e48b0038c"
+  },
+  {
+   "path": "DISCLAIMER.md",
+   "blob": "6c02fe1782af65ec966ba08bc2fbfd4e0120df91"
+  },
+  {
+   "path": "POLICY.md",
+   "blob": "90525b178434958068599cd15dbaa50594b5f296"
+  },
+  {
+   "path": "README.md",
+   "blob": "a3c5502c3cafffebebdc874db80ed6a5f2427126"
+  },
+  {
+   "path": "app/testkey.jks",
+   "blob": "7faa3c925984af756eea28b06f8124442ed0bb06"
+  },
+  {
+   "path": "updates.json",
+   "blob": "757bbffc16141ec5e620a453ef89653ebb26d88e"
+  }
+ ],
+ "excluded_trees": [
+  {
+   "path": "fastlane",
+   "tree": "8be382d62b55754ee4eb2bdcf96db06787ee57e1"
+  }
+ ]
+}

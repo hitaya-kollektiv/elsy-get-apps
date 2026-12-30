@@ -1,0 +1,18 @@
+--- a/app/src/main/java/com/aurora/store/compose/ui/about/AboutScreen.kt
++++ b/app/src/main/java/com/aurora/store/compose/ui/about/AboutScreen.kt
+@@ -34,0 +35,1 @@
++import androidx.compose.ui.text.style.TextAlign
+@@ -114,1 +115,2 @@
+-            items(items = links, key = { item -> item.id }) { link ->
++            // Elsy: what it is and where Aurora comes from. No addresses for gifts on a member's phone
++            items(items = links.filter { it.icon in elsyLinks }, key = { item -> item.id }) { link ->
+@@ -138,0 +141,2 @@
++
++private val elsyLinks = setOf(R.drawable.ic_about, R.drawable.ic_gitlab)
+@@ -172,1 +176,1 @@
+-            text = stringResource(R.string.made_with_love, String(Character.toChars(0x2764))),
++            text = stringResource(R.string.elsy_changed),
+@@ -174,2 +178,1 @@
+-            maxLines = 1,
+-            overflow = TextOverflow.Ellipsis
++            textAlign = TextAlign.Center

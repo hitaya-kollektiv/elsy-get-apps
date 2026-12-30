@@ -1,0 +1,5 @@
+--- a/app/src/main/java/com/aurora/store/data/room/RoomModule.kt
++++ b/app/src/main/java/com/aurora/store/data/room/RoomModule.kt
+@@ -73,0 +74,2 @@
++        // Elsy: an older version of this app may have to start with the data of a newer one
++        .fallbackToDestructiveMigrationOnDowngrade(dropAllTables = true)

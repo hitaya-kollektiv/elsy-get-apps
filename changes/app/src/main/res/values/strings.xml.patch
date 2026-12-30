@@ -1,0 +1,5 @@
+--- a/app/src/main/res/values/strings.xml
++++ b/app/src/main/res/values/strings.xml
+@@ -9,1 +9,1 @@
+-    <string name="app_name" translatable="false">"Aurora Store"</string>
++    <string name="app_name" translatable="false">@string/elsy_more_apps</string>

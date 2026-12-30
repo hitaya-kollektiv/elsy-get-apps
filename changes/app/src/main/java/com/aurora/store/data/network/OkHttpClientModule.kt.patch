@@ -1,0 +1,17 @@
+--- a/app/src/main/java/com/aurora/store/data/network/OkHttpClientModule.kt
++++ b/app/src/main/java/com/aurora/store/data/network/OkHttpClientModule.kt
+@@ -24,0 +25,1 @@
++import java.io.IOException
+@@ -76,0 +78,9 @@
++    /** Elsy: Aurora's account server refuses this build, and we respect that. Nothing here may ask it anything. */
++    private val notAuroraInterceptor = Interceptor { chain ->
++        val host = chain.request().url.host
++        if (host == "auroraoss.com" || host.endsWith(".auroraoss.com")) {
++            throw IOException("Elsy's build sends nothing to $host")
++        }
++        chain.proceed(chain.request())
++    }
++
+@@ -85,0 +96,2 @@
++            .addInterceptor(notAuroraInterceptor)
++            .addNetworkInterceptor(notAuroraInterceptor) // a redirect too

@@ -1,0 +1,5 @@
+--- a/app/src/main/java/com/aurora/store/data/model/BuildType.kt
++++ b/app/src/main/java/com/aurora/store/data/model/BuildType.kt
+@@ -14,1 +14,1 @@
+-    RELEASE("com.aurora.store"),
++    RELEASE("com.helloelsy.apps"),

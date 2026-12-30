@@ -1,0 +1,33 @@
+--- a/app/src/main/java/com/aurora/store/data/helper/DownloadHelper.kt
++++ b/app/src/main/java/com/aurora/store/data/helper/DownloadHelper.kt
+@@ -63,0 +64,3 @@
++
++        /** Elsy: true while the phone has seen no Wi-Fi for a week. Set by each update check. */
++        @Volatile var updatesOnAnyNetwork = false
+@@ -208,1 +211,3 @@
+-                    list.find { it.status == DownloadStatus.QUEUED }
++                    // Elsy: what somebody waits for goes before an update that may be waiting for Wi-Fi
++                    list.filter { it.status == DownloadStatus.QUEUED }
++                        .minByOrNull { it.isInstalled }
+@@ -225,0 +231,11 @@
++    }
++
++    /** Elsy: somebody waits for it, also when it is a newer version of an app that is here. Any network. */
++    suspend fun enqueueAsked(app: App) {
++        enqueue(Download.fromApp(app).copy(isInstalled = false))
++    }
++
++    /** Elsy: an update that stands still without Wi-Fi goes back into the queue, so others can pass. */
++    suspend fun stepAside(download: Download) {
++        WorkManager.getInstance(context).cancelAllWorkByTag("$PACKAGE_NAME:${download.packageName}")
++        downloadDao.updateStatus(download.packageName, DownloadStatus.QUEUED)
+@@ -431,1 +447,8 @@
+-            .setRequiredNetworkType(NetworkType.CONNECTED)
++            // Elsy: an update that nobody is waiting for stays on Wi-Fi, see ElsyStore.mayUpdate
++            .setRequiredNetworkType(
++                if (download.isInstalled && !AuroraApp.isForeground && !updatesOnAnyNetwork) {
++                    NetworkType.UNMETERED
++                } else {
++                    NetworkType.CONNECTED
++                }
++            )

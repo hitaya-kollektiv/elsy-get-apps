@@ -1,0 +1,41 @@
+--- a/app/src/main/java/com/aurora/store/data/work/UpdateWorker.kt
++++ b/app/src/main/java/com/aurora/store/data/work/UpdateWorker.kt
+@@ -23,1 +22,0 @@
+-import com.aurora.gplayapi.PlayClient
+@@ -35,1 +33,0 @@
+-import com.aurora.store.data.providers.AccountProvider
+@@ -42,0 +41,1 @@
++import com.aurora.store.elsy.ElsyStore
+@@ -83,1 +82,1 @@
+-    private val playClient: PlayClient,
++    private val elsyStore: ElsyStore,
+@@ -118,2 +116,0 @@
+-        val authResult = super.doWork()
+-
+@@ -132,1 +129,1 @@
+-        if (updateMode == UpdateMode.DISABLED || !AccountProvider.isLoggedIn(context)) {
++        if (updateMode == UpdateMode.DISABLED) {
+@@ -137,5 +134,8 @@
+-        // Result.Success is restricted to androidx.work; Result compares by type and output
+-        // data, and AuthWorker only ever succeeds with an empty Result.success().
+-        if (authResult != Result.success()) {
+-            Log.i(TAG, "AuthData is not valid, retrying later!")
+-            return Result.retry()
++        // Elsy: no account is needed. Wi-Fi only, but for a phone without one
++        if (updateMode != UpdateMode.CHECK_ONLY) {
++            if (!elsyStore.mayUpdate()) {
++                Log.i(TAG, "No Wi-Fi, updates wait")
++                return Result.success()
++            }
++            DownloadHelper.updatesOnAnyNetwork = elsyStore.isOnMobileData()
++            elsyStore.unblock()
+@@ -274,4 +274,5 @@
+-            val updates = playClient.apps.details(
+-                filteredPackages,
+-                installed = installedApps(filteredPackages)
+-            )
++            if (filteredPackages.isEmpty()) return@withContext emptyList()
++            val installedCopies = installedApps(filteredPackages)
++            val updates = elsyStore.catalogue {
++                it.apps.details(filteredPackages, installed = installedCopies)
++            }

@@ -1,0 +1,13 @@
+--- a/app/src/main/java/com/aurora/store/AuroraApp.kt
++++ b/app/src/main/java/com/aurora/store/AuroraApp.kt
+@@ -27,0 +28,2 @@
++import com.aurora.store.elsy.ElsyDefaults
++import com.aurora.store.elsy.ElsyStore
+@@ -52,0 +55,3 @@
++    @Inject
++    lateinit var elsyStore: ElsyStore
++
+@@ -73,0 +79,1 @@
++        ElsyDefaults.apply(this, updateHelper)
+@@ -93,0 +100,1 @@
++        elsyStore.start()

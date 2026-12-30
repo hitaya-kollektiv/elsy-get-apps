@@ -1,0 +1,23 @@
+--- a/app/src/main/java/com/aurora/store/util/NotificationUtil.kt
++++ b/app/src/main/java/com/aurora/store/util/NotificationUtil.kt
+@@ -23,1 +22,0 @@
+-import com.aurora.store.ComposeActivity
+@@ -25,1 +23,0 @@
+-import com.aurora.store.compose.navigation.Screen
+@@ -654,0 +653,4 @@
++    /** Elsy: this build has no pages of its own, so a notice leads to Elsy. */
++    private fun elsyIntent(context: Context): Intent? =
++        context.packageManager.getLaunchIntentForPackage("com.helloelsy.phone")
++
+@@ -656,4 +658,1 @@
+-        val intent = Intent(context, ComposeActivity::class.java).apply {
+-            putExtra(Screen.PARCEL_KEY, Screen.AppDetails(packageName) as android.os.Parcelable)
+-            flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
+-        }
++        val intent = elsyIntent(context) ?: return null
+@@ -670,4 +669,1 @@
+-        val intent = Intent(context, ComposeActivity::class.java).apply {
+-            putExtra(Screen.PARCEL_KEY, Screen.Main(initialTab) as android.os.Parcelable)
+-            flags = Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TASK
+-        }
++        val intent = elsyIntent(context) ?: return null
